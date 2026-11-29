@@ -374,6 +374,16 @@
   ],
   "last_seen": "2026-11-28"
  },
+ "ryukyushimpo.jp": {
+  "publisher": "琉球新報デジタル",
+  "count": 2,
+  "first_seen": "2026-11-04",
+  "examples": [
+   "米議会、ＣＥＯ追及へ エヌビディア フアン氏復帰 安保巡る脅威 究明の姿勢",
+   "タイが輸入ＥＶ 物品税引き上げ 来年１月、国内投資促す"
+  ],
+  "last_seen": "2026-11-29"
+ },
  "thecanadianpressnews.ca": {
   "publisher": "thecanadianpressnews.ca",
   "count": 1,
@@ -1202,15 +1212,6 @@
   ],
   "last_seen": "2026-11-04"
  },
- "ryukyushimpo.jp": {
-  "publisher": "琉球新報デジタル",
-  "count": 1,
-  "first_seen": "2026-11-04",
-  "examples": [
-   "タイが輸入ＥＶ 物品税引き上げ 来年１月、国内投資促す"
-  ],
-  "last_seen": "2026-11-04"
- },
  "riken.jp": {
   "publisher": "riken.jp",
   "count": 1,
@@ -1462,5 +1463,23 @@
    "中国に禁輸半導体＝米エヌビディア製、アリス氏関係―報道"
   ],
   "last_seen": "2026-11-28"
+ },
+ "atpartners.co.jp": {
+  "publisher": "AT PARTNERS",
+  "count": 1,
+  "first_seen": "2026-11-29",
+  "examples": [
+   "生成AIのOpenAI、AI端末の営業秘密と部品調達をめぐりAppleに反訴"
+  ],
+  "last_seen": "2026-11-29"
+ },
+ "tradersunion.com": {
+  "publisher": "Traders Union",
+  "count": 1,
+  "first_seen": "2026-11-29",
+  "examples": [
+   "島津製作所、半導体装置向け分子ポンプ増産へ京都工場のメッキ能力を増強"
+  ],
+  "last_seen": "2026-11-29"
  }
 }
