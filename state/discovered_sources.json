@@ -1,14 +1,14 @@
 {
  "news.yahoo.co.jp": {
   "publisher": "テクノエッジ",
-  "count": 18,
+  "count": 19,
   "first_seen": "2026-10-20",
   "examples": [
+   "フアン氏は先端半導体開発に専念を、トランプ氏 エヌビディア調査巡り",
    "初の外国人飛行士、地球に帰還 中国宇宙船に搭乗、パキスタン人",
-   "売れっ子AIなのに市場の評価は冷ややか…Claudeのアンソロピックが上場1週間で突きつけられたAI投資の難所",
-   "M!LK 曽野舜太、『不可抗力のI LOVE YOU』に出演 初の恋愛映画で知的な“料理男子”に"
+   "売れっ子AIなのに市場の評価は冷ややか…Claudeのアンソロピックが上場1週間で突きつけられたAI投資の難所"
   ],
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "reuters.com": {
   "publisher": "reuters.com",
@@ -56,14 +56,14 @@
  },
  "nishinippon.co.jp": {
   "publisher": "西日本新聞me",
-  "count": 6,
+  "count": 7,
   "first_seen": "2026-10-10",
   "examples": [
+   "日産自動車の自動運転車両の遠隔管制室＝3日午後、横浜市 - 自動運転車両の管制室公開 日産、複数都市を集中管理 - 写真・画像(1/1)",
    "米空軍システム侵入と報道 ハッカー、情報流出に懸念",
-   "半導体大手エヌビディアのロゴと中国の国旗（ロイター＝共同） - 対中密輸で「巨大闇市場」形成 エヌビディア半導体、英紙報道 - 写真・画像(1/1)",
-   "TOTO、半導体関連の生産棟を新設 福岡・豊前市で600億円投資"
+   "半導体大手エヌビディアのロゴと中国の国旗（ロイター＝共同） - 対中密輸で「巨大闇市場」形成 エヌビディア半導体、英紙報道 - 写真・画像(1/1)"
   ],
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-12-03"
  },
  "xenospectrum.com": {
   "publisher": "XenoSpectrum",
@@ -384,6 +384,16 @@
   ],
   "last_seen": "2026-11-29"
  },
+ "diamond.jp": {
+  "publisher": "ダイヤモンド・オンライン",
+  "count": 2,
+  "first_seen": "2026-10-01",
+  "examples": [
+   "エヌビディア半導体、中国に「密輸されたと思う」＝フアン氏 | The Wall Street Journal発",
+   "メタの「ミューズ」を試してみた 便利な反面、怖さも | The Wall Street Journal発"
+  ],
+  "last_seen": "2026-12-03"
+ },
  "thecanadianpressnews.ca": {
   "publisher": "thecanadianpressnews.ca",
   "count": 1,
@@ -489,15 +499,6 @@
   "first_seen": "2026-10-01",
   "examples": [
    "グーグル、次世代モデル「Gemini 4 Argon」を発表 OpenAI・Anthropicをベンチマークで上回ったと主張"
-  ],
-  "last_seen": "2026-10-01"
- },
- "diamond.jp": {
-  "publisher": "ダイヤモンド・オンライン",
-  "count": 1,
-  "first_seen": "2026-10-01",
-  "examples": [
-   "メタの「ミューズ」を試してみた 便利な反面、怖さも | The Wall Street Journal発"
   ],
   "last_seen": "2026-10-01"
  },
@@ -1490,5 +1491,14 @@
    "【サイバー攻撃】個人情報、闇サイトで売買"
   ],
   "last_seen": "2026-11-30"
+ },
+ "dempa-digital.com": {
+  "publisher": "電波新聞デジタル",
+  "count": 1,
+  "first_seen": "2026-12-03",
+  "examples": [
+   "米メタの詐欺広告対策不十分 デジタル法違反と暫定判断 EU"
+  ],
+  "last_seen": "2026-12-03"
  }
 }
