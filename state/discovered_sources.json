@@ -12,14 +12,14 @@
  },
  "reuters.com": {
   "publisher": "reuters.com",
-  "count": 12,
+  "count": 13,
   "first_seen": "2026-09-30",
   "examples": [
+   "エヌビディア、四半期報告提出延期か 株価9％安 | ロイター",
    "米、エヌビディアに対中半導体販売の説明要求＝財務長官",
-   "孫正義氏、ＳＫハイニックスの1兆ドル買収を一時検討＝メディア",
-   "アンソロピックＩＰＯ、上場後の値動きに警戒感"
+   "孫正義氏、ＳＫハイニックスの1兆ドル買収を一時検討＝メディア"
   ],
-  "last_seen": "2026-11-23"
+  "last_seen": "2026-12-05"
  },
  "unite.ai": {
   "publisher": "Unite.AI",
@@ -31,6 +31,17 @@
    "Anthropic、ClaudeがNISTのECDSA曲線のシードを1990年代の乱数生成器にたどり着いたと発表"
   ],
   "last_seen": "2026-11-14"
+ },
+ "nishinippon.co.jp": {
+  "publisher": "西日本新聞me",
+  "count": 8,
+  "first_seen": "2026-10-10",
+  "examples": [
+   "4日、TSMCの魏哲家会長（左）と起工式に臨むトランプ米大統領＝米フェニックス - TSMC米半導体投資16兆円増 CEOが発表、トランプ氏歓迎 - 写真・画像(1/1)",
+   "日産自動車の自動運転車両の遠隔管制室＝3日午後、横浜市 - 自動運転車両の管制室公開 日産、複数都市を集中管理 - 写真・画像(1/1)",
+   "米空軍システム侵入と報道 ハッカー、情報流出に懸念"
+  ],
+  "last_seen": "2026-12-05"
  },
  "mezha.net": {
   "publisher": "mezha.net",
@@ -53,17 +64,6 @@
    "Claudeが楕円曲線ECDSAの起源を解明、NSAのシードはタイムスタンプだった"
   ],
   "last_seen": "2026-10-24"
- },
- "nishinippon.co.jp": {
-  "publisher": "西日本新聞me",
-  "count": 7,
-  "first_seen": "2026-10-10",
-  "examples": [
-   "日産自動車の自動運転車両の遠隔管制室＝3日午後、横浜市 - 自動運転車両の管制室公開 日産、複数都市を集中管理 - 写真・画像(1/1)",
-   "米空軍システム侵入と報道 ハッカー、情報流出に懸念",
-   "半導体大手エヌビディアのロゴと中国の国旗（ロイター＝共同） - 対中密輸で「巨大闇市場」形成 エヌビディア半導体、英紙報道 - 写真・画像(1/1)"
-  ],
-  "last_seen": "2026-12-03"
  },
  "xenospectrum.com": {
   "publisher": "XenoSpectrum",
@@ -393,6 +393,36 @@
    "メタの「ミューズ」を試してみた 便利な反面、怖さも | The Wall Street Journal発"
   ],
   "last_seen": "2026-12-03"
+ },
+ "forbesjapan.com": {
+  "publisher": "Forbes JAPAN",
+  "count": 2,
+  "first_seen": "2026-11-21",
+  "examples": [
+   "AI関連株とナスダック先物が下落、OpenAIの売上高「目標未達」報道──日本でもソフトバンクに波及",
+   "米SECがエヌビディアの会計処理を調査との報道、株価は7週連続安"
+  ],
+  "last_seen": "2026-12-05"
+ },
+ "afpbb.com": {
+  "publisher": "AFPBB News",
+  "count": 2,
+  "first_seen": "2026-11-21",
+  "examples": [
+   "トランプ氏、エヌビディアCEOを改めて擁護「犯罪的要素なかった」",
+   "トランプ氏、エヌビディア前CEOの復帰要求「いくつか悪い判断をしたが良いやつ」"
+  ],
+  "last_seen": "2026-12-05"
+ },
+ "shimotsuke.co.jp": {
+  "publisher": "下野新聞社",
+  "count": 2,
+  "first_seen": "2026-11-30",
+  "examples": [
+   "【エヌビディア】怒りに火、超党派で糾弾",
+   "【サイバー攻撃】個人情報、闇サイトで売買"
+  ],
+  "last_seen": "2026-12-05"
  },
  "thecanadianpressnews.ca": {
   "publisher": "thecanadianpressnews.ca",
@@ -1366,24 +1396,6 @@
   ],
   "last_seen": "2026-11-20"
  },
- "forbesjapan.com": {
-  "publisher": "Forbes JAPAN",
-  "count": 1,
-  "first_seen": "2026-11-21",
-  "examples": [
-   "米SECがエヌビディアの会計処理を調査との報道、株価は7週連続安"
-  ],
-  "last_seen": "2026-11-21"
- },
- "afpbb.com": {
-  "publisher": "AFPBB News",
-  "count": 1,
-  "first_seen": "2026-11-21",
-  "examples": [
-   "トランプ氏、エヌビディア前CEOの復帰要求「いくつか悪い判断をしたが良いやつ」"
-  ],
-  "last_seen": "2026-11-21"
- },
  "portal.uqmobile.jp": {
   "publisher": "UQライフ",
   "count": 1,
@@ -1482,15 +1494,6 @@
    "島津製作所、半導体装置向け分子ポンプ増産へ京都工場のメッキ能力を増強"
   ],
   "last_seen": "2026-11-29"
- },
- "shimotsuke.co.jp": {
-  "publisher": "下野新聞社",
-  "count": 1,
-  "first_seen": "2026-11-30",
-  "examples": [
-   "【サイバー攻撃】個人情報、闇サイトで売買"
-  ],
-  "last_seen": "2026-11-30"
  },
  "dempa-digital.com": {
   "publisher": "電波新聞デジタル",
