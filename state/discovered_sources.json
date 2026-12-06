@@ -12,14 +12,14 @@
  },
  "reuters.com": {
   "publisher": "reuters.com",
-  "count": 13,
+  "count": 14,
   "first_seen": "2026-09-30",
   "examples": [
+   "エヌビディアＣＥＯ、議会聴取で「覚えていない」138回",
    "エヌビディア、四半期報告提出延期か 株価9％安 | ロイター",
-   "米、エヌビディアに対中半導体販売の説明要求＝財務長官",
-   "孫正義氏、ＳＫハイニックスの1兆ドル買収を一時検討＝メディア"
+   "米、エヌビディアに対中半導体販売の説明要求＝財務長官"
   ],
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  "unite.ai": {
   "publisher": "Unite.AI",
@@ -423,6 +423,16 @@
    "【サイバー攻撃】個人情報、闇サイトで売買"
   ],
   "last_seen": "2026-12-05"
+ },
+ "mainichi.jp": {
+  "publisher": "毎日新聞",
+  "count": 2,
+  "first_seen": "2026-10-20",
+  "examples": [
+   "アンソロピックとオープンAI、ネットの脆弱性発見 共同声明",
+   "WSJ日本版：アンソロピック、IPO目論見書草案が示す急成長とリスク"
+  ],
+  "last_seen": "2026-12-06"
  },
  "thecanadianpressnews.ca": {
   "publisher": "thecanadianpressnews.ca",
@@ -1045,15 +1055,6 @@
   ],
   "last_seen": "2026-10-20"
  },
- "mainichi.jp": {
-  "publisher": "毎日新聞",
-  "count": 1,
-  "first_seen": "2026-10-20",
-  "examples": [
-   "WSJ日本版：アンソロピック、IPO目論見書草案が示す急成長とリスク"
-  ],
-  "last_seen": "2026-10-20"
- },
  "wgme.com": {
   "publisher": "WGME",
   "count": 1,
@@ -1512,5 +1513,14 @@
    "京王電鉄、情報漏えいの補償検討 サイバー攻撃、悪用確認で"
   ],
   "last_seen": "2026-12-04"
+ },
+ "eigajoho.com": {
+  "publisher": "映画情報どっとこむ",
+  "count": 1,
+  "first_seen": "2026-12-06",
+  "examples": [
+   "『映画ドラえもん のび太の蒸気時間車』主題歌アーティスト＆本ポスター解禁"
+  ],
+  "last_seen": "2026-12-06"
  }
 }
