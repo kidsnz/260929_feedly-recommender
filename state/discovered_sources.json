@@ -164,6 +164,17 @@
   ],
   "last_seen": "2026-11-28"
  },
+ "sankei.com": {
+  "publisher": "sankei.com",
+  "count": 3,
+  "first_seen": "2026-11-03",
+  "examples": [
+   "AIエージェントで共通規格の対応拡大 エヌビディア、マイクロソフトなど4社協力",
+   "CEOと不倫関係、中国スパイ疑惑の調査開始 エヌビディア 半導体の情報収集",
+   "欧州各地で冷蔵設備にサイバー攻撃 ベルギーのスーパー40店で温度上昇"
+  ],
+  "last_seen": "2026-12-08"
+ },
  "bloomberg.com": {
   "publisher": "bloomberg.com",
   "count": 2,
@@ -283,16 +294,6 @@
    "OpenAIが資金調達目標を100億ドル引き下げ、AI株安響く－FT紙"
   ],
   "last_seen": "2026-10-31"
- },
- "sankei.com": {
-  "publisher": "sankei.com",
-  "count": 2,
-  "first_seen": "2026-11-03",
-  "examples": [
-   "CEOと不倫関係、中国スパイ疑惑の調査開始 エヌビディア 半導体の情報収集",
-   "欧州各地で冷蔵設備にサイバー攻撃 ベルギーのスーパー40店で温度上昇"
-  ],
-  "last_seen": "2026-11-09"
  },
  "digitaltoday.co.kr": {
   "publisher": "디지털투데이",
@@ -1540,5 +1541,14 @@
    "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog"
   ],
   "last_seen": "2026-12-07"
+ },
+ "keisuke69.net": {
+  "publisher": "keisuke69.net",
+  "count": 1,
+  "first_seen": "2026-12-08",
+  "examples": [
+   "Claude Codeのクラウド環境でモバイルアプリ（React Native製）を開発する。MacのXcodeを使わずに。 - Sweet Escape"
+  ],
+  "last_seen": "2026-12-08"
  }
 }
