@@ -435,6 +435,16 @@
   ],
   "last_seen": "2026-12-06"
  },
+ "famitsu.com": {
+  "publisher": "famitsu.com",
+  "count": 2,
+  "first_seen": "2026-11-06",
+  "examples": [
+   "Keyの麻枝准氏が逝去。『AIR』や『CLANNAD』などを手掛けたクリエイター。後日、お別れの会を予定 | ゲーム・エンタメ最新情報のファミ通.com",
+   "水上悟志の漫画『スピリットサークル』TVアニメ化決定。『機動戦艦ナデシコ』の故・佐藤竜雄による最後の監督作に【2026年12月放送】 | ゲーム・エンタメ最新情報のファミ通.com"
+  ],
+  "last_seen": "2026-12-09"
+ },
  "thecanadianpressnews.ca": {
   "publisher": "thecanadianpressnews.ca",
   "count": 1,
@@ -1260,15 +1270,6 @@
   "first_seen": "2026-11-06",
   "examples": [
    "日経平均株価6万円を割る 一時4000円超下落 AI・半導体株中心に売り広がる（2026年11月5日掲載）｜日テレNEWS NNN"
-  ],
-  "last_seen": "2026-11-06"
- },
- "famitsu.com": {
-  "publisher": "famitsu.com",
-  "count": 1,
-  "first_seen": "2026-11-06",
-  "examples": [
-   "水上悟志の漫画『スピリットサークル』TVアニメ化決定。『機動戦艦ナデシコ』の故・佐藤竜雄による最後の監督作に【2026年12月放送】 | ゲーム・エンタメ最新情報のファミ通.com"
   ],
   "last_seen": "2026-11-06"
  },
