@@ -175,6 +175,17 @@
   ],
   "last_seen": "2026-12-08"
  },
+ "47news.jp": {
+  "publisher": "47news.jp",
+  "count": 3,
+  "first_seen": "2026-11-12",
+  "examples": [
+   "半導体ブームに自治体が熱視線 東京の国際展示会でアピール",
+   "米農務省にサイバー攻撃 機密情報漏えいの恐れ",
+   "【速報】エヌビディアCEO、女性幹部とも不倫か"
+  ],
+  "last_seen": "2026-12-11"
+ },
  "bloomberg.com": {
   "publisher": "bloomberg.com",
   "count": 2,
@@ -335,16 +346,6 @@
   ],
   "last_seen": "2026-11-21"
  },
- "47news.jp": {
-  "publisher": "47news.jp",
-  "count": 2,
-  "first_seen": "2026-11-12",
-  "examples": [
-   "米農務省にサイバー攻撃 機密情報漏えいの恐れ",
-   "【速報】エヌビディアCEO、女性幹部とも不倫か"
-  ],
-  "last_seen": "2026-11-21"
- },
  "hashout.jp": {
   "publisher": "shiritomo",
   "count": 2,
@@ -444,6 +445,16 @@
    "水上悟志の漫画『スピリットサークル』TVアニメ化決定。『機動戦艦ナデシコ』の故・佐藤竜雄による最後の監督作に【2026年12月放送】 | ゲーム・エンタメ最新情報のファミ通.com"
   ],
   "last_seen": "2026-12-09"
+ },
+ "abema.tv": {
+  "publisher": "ABEMA",
+  "count": 2,
+  "first_seen": "2026-11-27",
+  "examples": [
+   "アメリカ・タイム誌 「今年の人」に「アンソロピック」ダリオ・アモデイCEO",
+   "トランプ大統領の投資口座でエヌビディア株44回取引 今年1～9月 BBC報道"
+  ],
+  "last_seen": "2026-12-11"
  },
  "thecanadianpressnews.ca": {
   "publisher": "thecanadianpressnews.ca",
@@ -1459,15 +1470,6 @@
   "first_seen": "2026-11-27",
   "examples": [
    "米、スペースXに衛星100万基の配備承認 宇宙にAIデータセンター構築へ"
-  ],
-  "last_seen": "2026-11-27"
- },
- "abema.tv": {
-  "publisher": "ABEMA",
-  "count": 1,
-  "first_seen": "2026-11-27",
-  "examples": [
-   "トランプ大統領の投資口座でエヌビディア株44回取引 今年1～9月 BBC報道"
   ],
   "last_seen": "2026-11-27"
  },
