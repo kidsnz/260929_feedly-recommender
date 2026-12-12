@@ -12,14 +12,14 @@
  },
  "reuters.com": {
   "publisher": "reuters.com",
-  "count": 15,
+  "count": 16,
   "first_seen": "2026-09-30",
   "examples": [
+   "オープンＡＩが主力モデル改良版発表 アンソロピックに対抗",
    "中国航空宇宙ショー、戦闘機から人型兵士ロボットまで披露へ",
-   "エヌビディアＣＥＯ、議会聴取で「覚えていない」138回",
-   "エヌビディア、四半期報告提出延期か 株価9％安 | ロイター"
+   "エヌビディアＣＥＯ、議会聴取で「覚えていない」138回"
   ],
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-12"
  },
  "unite.ai": {
   "publisher": "Unite.AI",
@@ -153,6 +153,17 @@
   ],
   "last_seen": "2026-12-01"
  },
+ "sankei.com": {
+  "publisher": "sankei.com",
+  "count": 4,
+  "first_seen": "2026-11-03",
+  "examples": [
+   "ベセント財務長官に責任転嫁画策か エヌビディアの半導体中国流出でラトニック商務長官",
+   "AIエージェントで共通規格の対応拡大 エヌビディア、マイクロソフトなど4社協力",
+   "CEOと不倫関係、中国スパイ疑惑の調査開始 エヌビディア 半導体の情報収集"
+  ],
+  "last_seen": "2026-12-12"
+ },
  "biz.chosun.com": {
   "publisher": "Chosunbiz",
   "count": 3,
@@ -163,17 +174,6 @@
    "エヌビディアがReflection AIに追加出資や買収検討中核人材確保も協議 - CHOSUNBIZ"
   ],
   "last_seen": "2026-11-28"
- },
- "sankei.com": {
-  "publisher": "sankei.com",
-  "count": 3,
-  "first_seen": "2026-11-03",
-  "examples": [
-   "AIエージェントで共通規格の対応拡大 エヌビディア、マイクロソフトなど4社協力",
-   "CEOと不倫関係、中国スパイ疑惑の調査開始 エヌビディア 半導体の情報収集",
-   "欧州各地で冷蔵設備にサイバー攻撃 ベルギーのスーパー40店で温度上昇"
-  ],
-  "last_seen": "2026-12-08"
  },
  "47news.jp": {
   "publisher": "47news.jp",
@@ -1553,5 +1553,14 @@
    "Claude Codeのクラウド環境でモバイルアプリ（React Native製）を開発する。MacのXcodeを使わずに。 - Sweet Escape"
   ],
   "last_seen": "2026-12-08"
+ },
+ "nara-np.co.jp": {
+  "publisher": "奈良新聞デジタル",
+  "count": 1,
+  "first_seen": "2026-12-12",
+  "examples": [
+   "ミャクミャク自動運転バス出発式 - 予約制、実証運行で万博技術体験"
+  ],
+  "last_seen": "2026-12-12"
  }
 }

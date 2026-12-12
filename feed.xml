@@ -5,8 +5,312 @@
     <link>https://kidsnz.github.io/260929_feedly-recommender/</link>
     <description>Feedly の既読記事から作った好みのプロファイルで、まだ読んでいない媒体の関連ニュースを毎日集めたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:45:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:51:24 +0000</lastBuildDate>
     <atom:link href="https://kidsnz.github.io/260929_feedly-recommender/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164296.html</link>
+      <description>該当トピック: AI・生成AI全般（Gemini, AI, AIモデル） / AIエージェント・AIコーディング（エージェント, コーディング, Codex） / OpenAI・ChatGPT（GPT, OpenAI, ChatGPT, Codex） / Anthropic・Claude（Opus, Anthropic, Claude） / テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Google） / ガジェット・PC・電子工作（専門媒体: PC Watch）｜出典: PC Watch｜同じ話題: 他5媒体（Excite エキサイト、OrcaRouter、Pasquale Pillitteri ほか）｜スコア 4.21</description>
+      <category>AI・生成AI全般</category>
+      <category>AIエージェント・AIコーディング</category>
+      <category>OpenAI・ChatGPT</category>
+      <category>Anthropic・Claude</category>
+      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
+      <category>ガジェット・PC・電子工作</category>
+      <guid isPermaLink="false">3dc1e7d77cb44dac0208f5e4bea17b7f3a9ede4a</guid>
+      <pubDate>Sat, 12 Dec 2026 00:28:52 +0000</pubDate>
+      <source url="https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf">PC Watch</source>
+    </item>
+    <item>
+      <title>アンソロピック、常時稼働AI「Claude Duet」一般提供 日本でも利用可能</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2164081.html</link>
+      <description>該当トピック: AI・生成AI全般（AI） / テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Mac, iOS, Android） / AIエージェント・AIコーディング（エージェント, AIエージェント） / Anthropic・Claude（アンソロピック, Claude, Anthropic） / ガジェット・PC・電子工作（レビュー）｜出典: Impress Watch｜同じ話題: 他4媒体（ITmedia AI+、ITmedia NEWS、watch.impress.co.jp ほか）｜スコア 3.29</description>
+      <category>AI・生成AI全般</category>
+      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
+      <category>AIエージェント・AIコーディング</category>
+      <category>Anthropic・Claude</category>
+      <category>ガジェット・PC・電子工作</category>
+      <guid isPermaLink="false">718fddf16fc29e0f01fa98227ccfd833bbd78d93</guid>
+      <pubDate>Fri, 11 Dec 2026 05:54:48 +0000</pubDate>
+      <source url="https://www.watch.impress.co.jp/data/rss/1.0/ipw/feed.rdf">Impress Watch</source>
+    </item>
+    <item>
+      <title>Hermes Agent入門 ― 学習して育つオープンソースAIエージェント実践ガイド</title>
+      <link>https://zenn.dev/mar_kun/books/hermes-agent-guide-jp</link>
+      <description>該当トピック: AI・生成AI全般（AI） / AIエージェント・AIコーディング（エージェント, AIエージェント, MCP） / 半導体・データセンター（メモリ）｜出典: Zenn: AI｜スコア 2.82</description>
+      <category>AI・生成AI全般</category>
+      <category>AIエージェント・AIコーディング</category>
+      <category>半導体・データセンター</category>
+      <guid isPermaLink="false">789ba994ec0ca664ff970b57d0fcb1421afb4af8</guid>
+      <pubDate>Sat, 12 Dec 2026 01:12:24 +0000</pubDate>
+      <source url="https://zenn.dev/topics/ai/feed">Zenn: AI</source>
+    </item>
+    <item>
+      <title>もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？</title>
+      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html</link>
+      <description>該当トピック: AI・生成AI全般（AI, Gemini） / AIエージェント・AIコーディング（エージェント, AIエージェント） / テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Google, Microsoft）｜出典: ITmedia AI+｜同じ話題: 他3媒体（@IT、ITmedia NEWS、itmedia.co.jp）｜スコア 2.76</description>
+      <category>AI・生成AI全般</category>
+      <category>AIエージェント・AIコーディング</category>
+      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
+      <guid isPermaLink="false">4d3a8521b71979226727dc387b26a8281f1bee4a</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://rss.itmedia.co.jp/rss/2.0/aiplus.xml">ITmedia AI+</source>
+    </item>
+    <item>
+      <title>AIに仕事を任せて見えたこれからの職業選択、会社選びとタスクとの相性</title>
+      <link>https://zenn.dev/yukihide_t/articles/05c53c3e0c1164</link>
+      <description>該当トピック: AI・生成AI全般（AI） / AIエージェント・AIコーディング（エージェント, AIエージェント） / 経済・マーケット・企業（株式）｜出典: Zenn: AI｜スコア 2.57</description>
+      <category>AI・生成AI全般</category>
+      <category>AIエージェント・AIコーディング</category>
+      <category>経済・マーケット・企業</category>
+      <guid isPermaLink="false">0152b67b280c6afe089310281ea73a332bf0ae82</guid>
+      <pubDate>Sat, 12 Dec 2026 01:02:57 +0000</pubDate>
+      <source url="https://zenn.dev/topics/ai/feed">Zenn: AI</source>
+    </item>
+    <item>
+      <title>ChatGPTとCodex、1回利用での電力消費は「テレビ15秒分」 OpenAIが調査</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2164275.html</link>
+      <description>該当トピック: AIエージェント・AIコーディング（Codex） / テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（専門媒体: Impress Watch） / OpenAI・ChatGPT（OpenAI, ChatGPT, Codex） / AI・生成AI全般（AI）｜出典: Impress Watch｜同じ話題: 他3媒体（ITmedia AI+、Yahoo!ニュース、千葉テレビ放送株式会社）｜スコア 2.48</description>
+      <category>AIエージェント・AIコーディング</category>
+      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
+      <category>OpenAI・ChatGPT</category>
+      <category>AI・生成AI全般</category>
+      <guid isPermaLink="false">b3fc0a58788665abd2bdf2fca1168d356c67a946</guid>
+      <pubDate>Fri, 11 Dec 2026 23:30:00 +0000</pubDate>
+      <source url="https://www.watch.impress.co.jp/data/rss/1.0/ipw/feed.rdf">Impress Watch</source>
+    </item>
+    <item>
+      <title>漫画の背景をAIで作る｜PixAIで空間アンカーとカメラアンカーを使った一貫性の検証</title>
+      <link>https://zenn.dev/satofun/articles/871ad9050afd72</link>
+      <description>該当トピック: AI・生成AI全般（AI） / AIエージェント・AIコーディング（専門媒体: Zenn: AI） / ガジェット・PC・電子工作（カメラ） / 映画・アニメ・映像（アニメ）｜出典: Zenn: AI｜スコア 2.46</description>
+      <category>AI・生成AI全般</category>
+      <category>AIエージェント・AIコーディング</category>
+      <category>ガジェット・PC・電子工作</category>
+      <category>映画・アニメ・映像</category>
+      <guid isPermaLink="false">695d3b731f214c84dce7155f996962bb096e7dcc</guid>
+      <pubDate>Sat, 12 Dec 2026 00:47:39 +0000</pubDate>
+      <source url="https://zenn.dev/topics/ai/feed">Zenn: AI</source>
+    </item>
+    <item>
+      <title>AIに経験者のようなテスト実行をしてもらうために、試行錯誤したはなし</title>
+      <link>https://zenn.dev/counterworks/articles/d19cfdaa2cc60b</link>
+      <description>該当トピック: AI・生成AI全般（AI） / AIエージェント・AIコーディング（専門媒体: Zenn: AI） / 経済・マーケット・企業（株式）｜出典: Zenn: AI｜スコア 2.16</description>
+      <category>AI・生成AI全般</category>
+      <category>AIエージェント・AIコーディング</category>
+      <category>経済・マーケット・企業</category>
+      <guid isPermaLink="false">79fc6317ab78ba289605d91e714fb90c7f271fb8</guid>
+      <pubDate>Sat, 12 Dec 2026 02:00:05 +0000</pubDate>
+      <source url="https://zenn.dev/topics/ai/feed">Zenn: AI</source>
+    </item>
+    <item>
+      <title>オープンＡＩが主力モデル改良版発表 アンソロピックに対抗</title>
+      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNX19COW5pZG85c3dHOS03UUJCZUJqQ3Z3bmNrcGJRT051VzVxRGxUWnhfOXNrd3oyTFFEaWRHWDVZbnhtVkxJaDZ4RmE2M2tvZHBQYy1TUkhPbWdSRnl0YXA5S1Z4bUw1V0UzVUN5VGpFcjg5NGpKbms1bmliTjRUbGlZaw?oc=5</link>
+      <description>該当トピック: AI・生成AI全般（AI） / Anthropic・Claude（アンソロピック）｜出典: Reuters・Googleニュース経由｜同じ話題: 他10媒体（Infoseek、OANDA証券、Yahoo!ニュース ほか）｜スコア 1.99</description>
+      <category>AI・生成AI全般</category>
+      <category>Anthropic・Claude</category>
+      <guid isPermaLink="false">31267f666457050f260bd1d3d3e169ece95dca8c</guid>
+      <pubDate>Sat, 12 Dec 2026 00:49:19 +0000</pubDate>
+      <source url="https://news.google.com/rss/search?q=Anthropic+OR+Claude+OR+%E3%82%A2%E3%83%B3%E3%82%BD%E3%83%AD%E3%83%94%E3%83%83%E3%82%AF+when%3A1d&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Reuters</source>
+    </item>
+    <item>
+      <title>コンテキストスイッチとの戦い</title>
+      <link>https://zenn.dev/s_yoshida/articles/context-switch-battle</link>
+      <description>該当トピック: AIエージェント・AIコーディング（Claude Code） / AI・生成AI全般（専門媒体: Zenn: Claude Code） / Anthropic・Claude（Claude, Claude Code）｜出典: Zenn: Claude Code｜スコア 1.79</description>
+      <category>AIエージェント・AIコーディング</category>
+      <category>AI・生成AI全般</category>
+      <category>Anthropic・Claude</category>
+      <guid isPermaLink="false">d59916b3a5d538e92eaa3e12fdfd40b63f142b4f</guid>
+      <pubDate>Fri, 11 Dec 2026 21:10:15 +0000</pubDate>
+      <source url="https://zenn.dev/topics/claudecode/feed">Zenn: Claude Code</source>
+    </item>
+    <item>
+      <title>【レビュー】ワイドでタフそうな外観だけど意外にも重さや厚さを感じないFKMバンド『MinZ OMNI 26』—Apple Watch UltraとGARMINに両対応</title>
+      <link>https://taisy0.com/2026/12/12/231379.html</link>
+      <description>該当トピック: テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Apple） / ガジェット・PC・電子工作（レビュー）｜出典: 気になる、記になる…｜スコア 1.43</description>
+      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
+      <category>ガジェット・PC・電子工作</category>
+      <guid isPermaLink="false">877a2d613101eb4274439b647a910c0833aa14be</guid>
+      <pubDate>Sat, 12 Dec 2026 10:01:03 +0000</pubDate>
+      <source url="https://taisy0.com/feed">気になる、記になる…</source>
+    </item>
+    <item>
+      <title>しかけ絵本のような宇宙を旅するハート探しゲーム「ハートレジャー ステラージャーニー」，Switch2 / Switch向けに12月17日配信</title>
+      <link>https://www.4gamer.net/games/066/G106606/20261210051/</link>
+      <description>該当トピック: ゲーム（ゲーム, Switch 2, Switch2） / 宇宙・科学研究（宇宙）｜出典: 4Gamer.net｜同じ話題: 他3媒体（GameWith、ファミ通、毎日新聞）｜スコア 1.34</description>
+      <category>ゲーム</category>
+      <category>宇宙・科学研究</category>
+      <guid isPermaLink="false">168da7813615484ee728e3f33b67c9db424cf000</guid>
+      <pubDate>Sat, 12 Dec 2026 03:00:00 +0000</pubDate>
+      <source url="https://www.4gamer.net/rss/index.xml">4Gamer.net</source>
+    </item>
+    <item>
+      <title>「Claude Duet」が無料ランキング2位に</title>
+      <link>https://iphone-mania.jp/app-610011/</link>
+      <description>該当トピック: テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（iPhone） / Anthropic・Claude（Claude, Anthropic）｜出典: iPhone Mania｜同じ話題: 他1媒体（Qiita トレンド）｜スコア 1.30</description>
+      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
+      <category>Anthropic・Claude</category>
+      <guid isPermaLink="false">4a42350c389c04d6870691a571d05a65b5836179</guid>
+      <pubDate>Sat, 12 Dec 2026 04:00:23 +0000</pubDate>
+      <source url="https://iphone-mania.jp/feed/">iPhone Mania</source>
+    </item>
+    <item>
+      <title>【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門 - PC Watch</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/readitnow/2164301.html</link>
+      <description>該当トピック: ガジェット・PC・電子工作（PC） / テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Windows）｜出典: PC Watch｜スコア 1.03</description>
+      <category>ガジェット・PC・電子工作</category>
+      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
+      <guid isPermaLink="false">35ad9524cf75294e72f648841cbddbafb7689a04</guid>
+      <pubDate>Sat, 12 Dec 2026 02:37:21 +0000</pubDate>
+      <source url="https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf">PC Watch</source>
+    </item>
+    <item>
+      <title>AirPodsのカスタムEQ、なぜ3バンドだけ？Appleが明かす開発の裏側</title>
+      <link>https://iphone-mania.jp/airpods-610027/</link>
+      <description>該当トピック: テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Apple）｜出典: iPhone Mania｜スコア 0.98</description>
+      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
+      <guid isPermaLink="false">7e72f0e01443a2258242c51e43d0b30c37aa010d</guid>
+      <pubDate>Sat, 12 Dec 2026 06:27:30 +0000</pubDate>
+      <source url="https://iphone-mania.jp/feed/">iPhone Mania</source>
+    </item>
+    <item>
+      <title>MacBook Neoの全8モデルが在庫あり〜Mac整備済製品【12/12】</title>
+      <link>https://iphone-mania.jp/sale-610021/</link>
+      <description>該当トピック: テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Mac, MacBook, Apple）｜出典: iPhone Mania｜スコア 0.98</description>
+      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
+      <guid isPermaLink="false">dfa2b8ba8aa2fe5b53a89169ceae9b7441ffd67f</guid>
+      <pubDate>Sat, 12 Dec 2026 05:52:13 +0000</pubDate>
+      <source url="https://iphone-mania.jp/feed/">iPhone Mania</source>
+    </item>
+    <item>
+      <title>「映画クレヨンしんちゃん」最新作は27年夏休み公開！「ちちんおプイプイ！魔法のアホーニューワールド」でしんのすけが魔法使いに!?</title>
+      <link>https://animeanime.jp/article/2026/12/12/105572.html</link>
+      <description>該当トピック: 映画・アニメ・映像（映画）｜出典: アニメ！アニメ！｜同じ話題: 他9媒体（MOVIE WALKER PRESS、Mantan Web、shinchan-movie.com ほか）｜スコア 0.97</description>
+      <category>映画・アニメ・映像</category>
+      <guid isPermaLink="false">2c229dfd81f2f6c6269463d6f97f9b7c7b1a8c5b</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:07 +0000</pubDate>
+      <source url="https://animeanime.jp/rss/index.rdf">アニメ！アニメ！</source>
+    </item>
+    <item>
+      <title>キーボード派にもおすすめ、鮮やかイエローなレバーレスアケコン「Command Trigger for PC」</title>
+      <link>https://ascii.jp/elem/000/004/459/4459390/?rss</link>
+      <description>該当トピック: ガジェット・PC・電子工作（PC, キーボード, ガジェット） / ゲーム（ゲーム）｜出典: ASCII.jp｜スコア 0.87</description>
+      <category>ガジェット・PC・電子工作</category>
+      <category>ゲーム</category>
+      <guid isPermaLink="false">172f67926ef6b675320fd8238c23f127d5bc5ecb</guid>
+      <pubDate>Sat, 12 Dec 2026 07:30:00 +0000</pubDate>
+      <source url="https://ascii.jp/rss.xml">ASCII.jp</source>
+    </item>
+    <item>
+      <title>半導体装置市場は28年に2790億ドルへ Rapidusはチップレット披露</title>
+      <link>https://eetimes.itmedia.co.jp/ee/articles/2612/12/news010.html</link>
+      <description>該当トピック: 半導体・データセンター（半導体, チップ, Rapidus）｜出典: EE Times Japan｜スコア 0.87</description>
+      <category>半導体・データセンター</category>
+      <guid isPermaLink="false">6e6409e070b7c5d8b5e75c64b31d6de3b5875a26</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
+      <source url="https://rss.itmedia.co.jp/rss/2.0/eetimes.xml">EE Times Japan</source>
+    </item>
+    <item>
+      <title>Microsoft「.NET Framework」の脆弱性悪用が拡大 適用済みでも必要な確認とは</title>
+      <link>https://www.itmedia.co.jp/enterprise/articles/2612/12/news007.html</link>
+      <description>該当トピック: テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Microsoft） / サイバーセキュリティ・プライバシー（脆弱性）｜出典: ITmedia エンタープライズ｜同じ話題: 他1媒体（ITmedia）｜スコア 0.78</description>
+      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
+      <category>サイバーセキュリティ・プライバシー</category>
+      <guid isPermaLink="false">6d3091bb2fd0867fd00369303decfcecbcaef514</guid>
+      <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+      <source url="https://rss.itmedia.co.jp/rss/2.0/enterprise.xml">ITmedia エンタープライズ</source>
+    </item>
+    <item>
+      <title>楽天証券の会見は、投資家の不安にどこまで答えたのか？ 2000円、二次被害……疑問への答え合わせ</title>
+      <link>https://www.businessinsider.jp/article/2612-rakuten-securities-data-leak-press-conference/</link>
+      <description>該当トピック: 経済・マーケット・企業（投資, 投資家）｜出典: Business Insider Japan｜スコア 0.78</description>
+      <category>経済・マーケット・企業</category>
+      <guid isPermaLink="false">f4492a5063eaa7faffb03336ac48f138770200ec</guid>
+      <pubDate>Sat, 12 Dec 2026 08:30:00 +0000</pubDate>
+      <source url="https://www.businessinsider.jp/feed/index.xml">Business Insider Japan</source>
+    </item>
+    <item>
+      <title>ロシアの「アンガラ1.2」、実用型で8回目の打ち上げ 軍事衛星を軌道投入</title>
+      <link>https://sorae.info/ssn/20261212-angara1-2.html</link>
+      <description>該当トピック: 宇宙・科学研究（衛星, 宇宙, ロケット）｜出典: sorae｜同じ話題: 他2媒体（Vietnam.vn、ｄメニューニュース）｜スコア 0.76</description>
+      <category>宇宙・科学研究</category>
+      <guid isPermaLink="false">0791d06f758af76f35c7f7bc969454b2a9066c1c</guid>
+      <pubDate>Sat, 12 Dec 2026 07:39:48 +0000</pubDate>
+      <source url="https://sorae.info/feed">sorae</source>
+    </item>
+    <item>
+      <title>東京建物、大阪北摂エリアの「キャピタランド データセンター 大阪01」に参画</title>
+      <link>https://cloud.watch.impress.co.jp/docs/news/2163532.html</link>
+      <description>該当トピック: 半導体・データセンター（データセンター） / 経済・マーケット・企業（株式）｜出典: Impress クラウドWatch｜スコア 0.74</description>
+      <category>半導体・データセンター</category>
+      <category>経済・マーケット・企業</category>
+      <guid isPermaLink="false">d2f189ec49eece968ae349916609612239355fba</guid>
+      <pubDate>Thu, 10 Dec 2026 23:00:00 +0000</pubDate>
+      <source url="https://cloud.watch.impress.co.jp/data/rss/1.0/clw/feed.rdf">Impress クラウドWatch</source>
+    </item>
+    <item>
+      <title>FGO×リアル脱出ゲーム「謎特異点 FINAL 無間冤罪地獄からの脱出」体験レポート。リアルキャストのモリアーティと共に，いざゴージャスな特異点攻略へ</title>
+      <link>https://www.4gamer.net/games/266/G026651/20261211002/</link>
+      <description>該当トピック: ゲーム（ゲーム）｜出典: 4Gamer.net｜スコア 0.72</description>
+      <category>ゲーム</category>
+      <guid isPermaLink="false">5f70b23ba595de0f168c13cb9d8a804faed003f0</guid>
+      <pubDate>Sat, 12 Dec 2026 09:52:39 +0000</pubDate>
+      <source url="https://www.4gamer.net/rss/index.xml">4Gamer.net</source>
+    </item>
+    <item>
+      <title>輝く3億個の星々が惑星探しの目印に ローマン宇宙望遠鏡が観測した天の川銀河の中心部</title>
+      <link>https://sorae.info/astronomy/20261212-galactic-center-roman.html</link>
+      <description>該当トピック: 宇宙・科学研究（宇宙, NASA）｜出典: sorae｜同じ話題: 他1媒体（Infoseek）｜スコア 0.67</description>
+      <category>宇宙・科学研究</category>
+      <guid isPermaLink="false">6274baab337e66e77cbd368b6d2a015d799bbcbf</guid>
+      <pubDate>Sat, 12 Dec 2026 01:46:08 +0000</pubDate>
+      <source url="https://sorae.info/feed">sorae</source>
+    </item>
+    <item>
+      <title>ベセント財務長官に責任転嫁画策か エヌビディアの半導体中国流出でラトニック商務長官</title>
+      <link>https://news.google.com/rss/articles/CBMidkFVX3lxTE11YVl6dTRLczRBTGl3bE4wcnBNdnpvYU4wdFVJNzNnV1k3c2YzOGpad2JzR29QNTBIUkUycEJDNF9LTGlBTzRHaE52X0pJZWhBUlFrNEhzVVNwSTNzd2NiWlAxMjUyUURLUzNNaUo1VzNrOVhhNEE?oc=5</link>
+      <description>該当トピック: 半導体・データセンター（半導体, エヌビディア）｜出典: 産経ニュース・Googleニュース経由｜同じ話題: 他3媒体（毎日新聞、産経新聞、西日本新聞me）｜スコア 0.61</description>
+      <category>半導体・データセンター</category>
+      <guid isPermaLink="false">fa03b2899f3a4294fe8c6d1415ad6ecbea5e637b</guid>
+      <pubDate>Sat, 12 Dec 2026 01:34:20 +0000</pubDate>
+      <source url="https://news.google.com/rss/search?q=%E3%82%A8%E3%83%8C%E3%83%93%E3%83%87%E3%82%A3%E3%82%A2+OR+%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+TSMC+OR+HBM+when%3A1d&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">産経ニュース</source>
+    </item>
+    <item>
+      <title>チンパンジーは大昔のウイルスに脳の遺伝子を封印され、ヒトは免れた</title>
+      <link>https://nazology.kusuguru.co.jp/archives/216349</link>
+      <description>該当トピック: 健康・医療・生物（ウイルス, 遺伝子, 感染） / 宇宙・科学研究（研究チーム）｜出典: ナゾロジー｜同じ話題: 他1媒体（ニコニコニュース）｜スコア 0.55</description>
+      <category>健康・医療・生物</category>
+      <category>宇宙・科学研究</category>
+      <guid isPermaLink="false">63f162a249ff45b6985bca0f4c48202118728f35</guid>
+      <pubDate>Sat, 12 Dec 2026 07:30:00 +0000</pubDate>
+      <source url="https://nazology.kusuguru.co.jp/feed">ナゾロジー</source>
+    </item>
+    <item>
+      <title>【総集編】2026年「投資園」BEST5！億り人のテクニック&amp;極意を一気見！／名古屋の長期投資家さん／上岡正明さん／ナスダッ子さん／東山一悟さん／Rickyさん | ビジネス | 東洋経済オンライン</title>
+      <link>https://toyokeizai.net/articles/-/967455?utm_source=rss&amp;utm_medium=http&amp;utm_campaign=link_back</link>
+      <description>該当トピック: 経済・マーケット・企業（投資, 投資家）｜出典: 東洋経済オンライン｜スコア 0.52</description>
+      <category>経済・マーケット・企業</category>
+      <guid isPermaLink="false">7148c78a8717663cd00a3ef46dfd448bdc35ee23</guid>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+      <source url="https://toyokeizai.net/list/feed/rss">東洋経済オンライン</source>
+    </item>
+    <item>
+      <title>ミャクミャク自動運転バス出発式 - 予約制、実証運行で万博技術体験</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MU3NaeTR1NGFkeU15ZUJBMUs1WWZMZVRMMFBQWFBwLXYyUFVWdWthRHE4N2t4SjNuakk4ZU5pNUVxSVVrWEJPUHc0MEhKSUxkS1Z4VGpSa3VYN1EySVFUeVlVaFA?oc=5</link>
+      <description>該当トピック: クルマ・EV・ロボット・自動運転（自動運転）｜出典: 奈良新聞デジタル・Googleニュース経由｜同じ話題: 他9媒体（Infoseek、NEWSjp、Yahoo!ニュース ほか）｜スコア 0.46</description>
+      <category>クルマ・EV・ロボット・自動運転</category>
+      <guid isPermaLink="false">662d9c1b19487b300bb71d02237f733a054ae89e</guid>
+      <pubDate>Sat, 12 Dec 2026 08:22:02 +0000</pubDate>
+      <source url="https://news.google.com/rss/search?q=%E8%87%AA%E5%8B%95%E9%81%8B%E8%BB%A2+OR+EV+OR+%E4%BA%BA%E5%9E%8B%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88+when%3A1d&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">奈良新聞デジタル</source>
+    </item>
+    <item>
+      <title>写真で見る ヒョンデ新型EVミニバン「スターリア」</title>
+      <link>https://car.watch.impress.co.jp/docs/news/photo/2163921.html</link>
+      <description>該当トピック: クルマ・EV・ロボット・自動運転（EV, 自動車, 電気自動車）｜出典: Car Watch｜スコア 0.41</description>
+      <category>クルマ・EV・ロボット・自動運転</category>
+      <guid isPermaLink="false">a4849cdeabca58f35007d59742978b568073f7ca</guid>
+      <pubDate>Fri, 11 Dec 2026 05:37:42 +0000</pubDate>
+      <source url="https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf">Car Watch</source>
+    </item>
     <item>
       <title>どうなるAIエージェントのコンテキスト共有：OpenAIなど4社が標準化を表明もObsidianは反対、GoogleとAnthropicは不参加</title>
       <link>https://www.techno-edge.net/article/2026/12/11/5975.html</link>
@@ -1828,315 +2132,6 @@
       <guid isPermaLink="false">1edd7ae9d6fc3abab03a643835bdca44252a89c7</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://nazology.kusuguru.co.jp/feed">ナゾロジー</source>
-    </item>
-    <item>
-      <title>AI エージェントを 4 つ同時に回すと何が起きるか — lid-check で確かめ、メニューバーで見る</title>
-      <link>https://zenn.dev/dawon/articles/6a659aeee54141</link>
-      <description>該当トピック: AI・生成AI全般（AI, Gemini） / AIエージェント・AIコーディング（エージェント, コーディング, Claude Code, Codex） / Anthropic・Claude（Claude, Claude Code） / テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Mac） / OpenAI・ChatGPT（Codex）｜出典: Zenn: Claude Code｜スコア 3.07</description>
-      <category>AI・生成AI全般</category>
-      <category>AIエージェント・AIコーディング</category>
-      <category>Anthropic・Claude</category>
-      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
-      <category>OpenAI・ChatGPT</category>
-      <guid isPermaLink="false">6cbd8f4bb40cd4cc73eab571049e1a4b97e67fd7</guid>
-      <pubDate>Fri, 04 Dec 2026 09:47:01 +0000</pubDate>
-      <source url="https://zenn.dev/topics/claudecode/feed">Zenn: Claude Code</source>
-    </item>
-    <item>
-      <title>Even G2がMuseやGrok Bot対応、『Museメガネ』にして使ってみた Claude CodeやCodexカスタムエージェントも一般解禁</title>
-      <link>https://www.techno-edge.net/article/2026/12/04/5909.html</link>
-      <description>該当トピック: AIエージェント・AIコーディング（エージェント, Claude Code, Codex） / AI・生成AI全般（Grok, xAI） / Anthropic・Claude（Claude, Claude Code） / OpenAI・ChatGPT（Codex） / テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Meta） / ガジェット・PC・電子工作（スマートグラス）｜出典: テクノエッジ｜同じ話題: 他2媒体（Yahoo!ニュース、テクノエッジ TechnoEdge）｜スコア 2.98</description>
-      <category>AIエージェント・AIコーディング</category>
-      <category>AI・生成AI全般</category>
-      <category>Anthropic・Claude</category>
-      <category>OpenAI・ChatGPT</category>
-      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
-      <category>ガジェット・PC・電子工作</category>
-      <guid isPermaLink="false">51ee4fc0e67cba034c45d48ce36179f16914330e</guid>
-      <pubDate>Fri, 04 Dec 2026 09:44:49 +0000</pubDate>
-      <source url="https://www.techno-edge.net/rss20/index.rdf">テクノエッジ</source>
-    </item>
-    <item>
-      <title>Remotion×AIエージェントで動画をコードのように直す「rereel」の設計と仕組み</title>
-      <link>https://zenn.dev/mathru/articles/6a2ae349df7464</link>
-      <description>該当トピック: AI・生成AI全般（AI） / AIエージェント・AIコーディング（エージェント, AIエージェント, Claude Code, Codex） / Anthropic・Claude（Claude, Claude Code） / OpenAI・ChatGPT（Codex）｜出典: Zenn: Claude Code｜スコア 2.90</description>
-      <category>AI・生成AI全般</category>
-      <category>AIエージェント・AIコーディング</category>
-      <category>Anthropic・Claude</category>
-      <category>OpenAI・ChatGPT</category>
-      <guid isPermaLink="false">ce4342c758fb855b5f84df46865cf46aabb99f86</guid>
-      <pubDate>Fri, 04 Dec 2026 11:45:41 +0000</pubDate>
-      <source url="https://zenn.dev/topics/claudecode/feed">Zenn: Claude Code</source>
-    </item>
-    <item>
-      <title>【今月の自作PCレシピ】約31万円でここまでできる！ 総メモリー80GBのローカルLLM自作レシピ</title>
-      <link>https://ascii.jp/elem/000/004/457/4457026/?rss</link>
-      <description>該当トピック: ガジェット・PC・電子工作（PC, 自作PC） / 半導体・データセンター（メモリ, メモリー） / AI・生成AI全般（LLM） / AIエージェント・AIコーディング（ローカルLLM） / ゲーム（ゲーム）｜出典: ASCII.jp｜スコア 2.62</description>
-      <category>ガジェット・PC・電子工作</category>
-      <category>半導体・データセンター</category>
-      <category>AI・生成AI全般</category>
-      <category>AIエージェント・AIコーディング</category>
-      <category>ゲーム</category>
-      <guid isPermaLink="false">7aaac881fcd1dc3d0f648ac6585b5bb2938a7ad6</guid>
-      <pubDate>Sat, 05 Dec 2026 01:00:00 +0000</pubDate>
-      <source url="https://ascii.jp/rss.xml">ASCII.jp</source>
-    </item>
-    <item>
-      <title>ClaudeがApple Watchでの音声対話に対応 全プランで利用可</title>
-      <link>https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/</link>
-      <description>該当トピック: AI・生成AI全般（AI） / テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Apple） / Anthropic・Claude（Claude, Anthropic）｜出典: ITmedia AI+｜同じ話題: 他2媒体（ITmedia、Infoseek）｜スコア 2.58</description>
-      <category>AI・生成AI全般</category>
-      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
-      <category>Anthropic・Claude</category>
-      <guid isPermaLink="false">0c7729417815d1de3856e0f31edd29280d27c159</guid>
-      <pubDate>Fri, 04 Dec 2026 22:00:00 +0000</pubDate>
-      <source url="https://rss.itmedia.co.jp/rss/2.0/aiplus.xml">ITmedia AI+</source>
-    </item>
-    <item>
-      <title>AIに『目』を与えてFlutterアプリ開発を変える</title>
-      <link>https://zenn.dev/koji_1009/articles/cdac2c0d3cb84f</link>
-      <description>該当トピック: AI・生成AI全般（AI） / AIエージェント・AIコーディング（エージェント, AIエージェント） / ガジェット・PC・電子工作（レビュー）｜出典: Zenn: AI｜スコア 2.53</description>
-      <category>AI・生成AI全般</category>
-      <category>AIエージェント・AIコーディング</category>
-      <category>ガジェット・PC・電子工作</category>
-      <guid isPermaLink="false">ffeb94384a3d8150232d3e2c01325de24844d62d</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:09 +0000</pubDate>
-      <source url="https://zenn.dev/topics/ai/feed">Zenn: AI</source>
-    </item>
-    <item>
-      <title>参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入</title>
-      <link>https://monoist.itmedia.co.jp/mn/articles/2612/05/news008.html</link>
-      <description>該当トピック: AI・生成AI全般（AI） / AIエージェント・AIコーディング（エージェント, AIエージェント） / クルマ・EV・ロボット・自動運転（ロボット）｜出典: MONOist｜スコア 2.36</description>
-      <category>AI・生成AI全般</category>
-      <category>AIエージェント・AIコーディング</category>
-      <category>クルマ・EV・ロボット・自動運転</category>
-      <guid isPermaLink="false">81b0ae8226173e3705093a71d005b840677c9b5f</guid>
-      <pubDate>Fri, 04 Dec 2026 22:00:00 +0000</pubDate>
-      <source url="https://rss.itmedia.co.jp/rss/2.0/monoist.xml">MONOist</source>
-    </item>
-    <item>
-      <title>「無視してはならない」――Cloudflare CEOが警鐘 OpenAI、Googleら8社が「ポスト量子暗号」への早期移行を支持</title>
-      <link>https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/</link>
-      <description>該当トピック: AI・生成AI全般（専門媒体: ITmedia AI+） / テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Google） / OpenAI・ChatGPT（OpenAI） / 宇宙・科学研究（量子） / Anthropic・Claude（Anthropic）｜出典: ITmedia AI+｜同じ話題: 他2媒体（gihyo.jp、itmedia.co.jp）｜スコア 2.34</description>
-      <category>AI・生成AI全般</category>
-      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
-      <category>OpenAI・ChatGPT</category>
-      <category>宇宙・科学研究</category>
-      <category>Anthropic・Claude</category>
-      <guid isPermaLink="false">0baa6da84c679c2985da51e7fdce5ac2822254d1</guid>
-      <pubDate>Thu, 03 Dec 2026 23:00:00 +0000</pubDate>
-      <source url="https://rss.itmedia.co.jp/rss/2.0/aiplus.xml">ITmedia AI+</source>
-    </item>
-    <item>
-      <title>スキルだけはAI生成するな</title>
-      <link>https://zenn.dev/aster_void/articles/867ad5b4f70941</link>
-      <description>該当トピック: AI・生成AI全般（AI） / AIエージェント・AIコーディング（エージェント）｜出典: Zenn: AI｜スコア 2.28</description>
-      <category>AI・生成AI全般</category>
-      <category>AIエージェント・AIコーディング</category>
-      <guid isPermaLink="false">a15e52c3146ab3e4880f17a4b66cf1ae8bb1d58c</guid>
-      <pubDate>Fri, 04 Dec 2026 18:44:59 +0000</pubDate>
-      <source url="https://zenn.dev/topics/ai/feed">Zenn: AI</source>
-    </item>
-    <item>
-      <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
-      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
-      <description>該当トピック: AIエージェント・AIコーディング（エージェント, コーディング） / AI・生成AI全般（AI）｜出典: Zenn: Claude Code｜同じ話題: 他1媒体（はてなブックマーク IT 人気）｜スコア 2.26</description>
-      <category>AIエージェント・AIコーディング</category>
-      <category>AI・生成AI全般</category>
-      <guid isPermaLink="false">6abab5be608df47dc8f2d021acc3e9868f5ce4bb</guid>
-      <pubDate>Fri, 04 Dec 2026 12:03:52 +0000</pubDate>
-      <source url="https://zenn.dev/topics/claudecode/feed">Zenn: Claude Code</source>
-    </item>
-    <item>
-      <title>子ども写真の「大人になった姿」を AI で作るときに押さえること</title>
-      <link>https://zenn.dev/growupai/articles/15cb2557e18c8b</link>
-      <description>該当トピック: AI・生成AI全般（AI） / AIエージェント・AIコーディング（専門媒体: Zenn: AI） / サイバーセキュリティ・プライバシー（プライバシー）｜出典: Zenn: AI｜スコア 2.07</description>
-      <category>AI・生成AI全般</category>
-      <category>AIエージェント・AIコーディング</category>
-      <category>サイバーセキュリティ・プライバシー</category>
-      <guid isPermaLink="false">c73914be7be5afeed99b0bd1adeaea75c892f489</guid>
-      <pubDate>Fri, 04 Dec 2026 17:53:11 +0000</pubDate>
-      <source url="https://zenn.dev/topics/ai/feed">Zenn: AI</source>
-    </item>
-    <item>
-      <title>AIへの指示を一元管理する仕組み：複数のAIツールとアカウントで前提を揃えるための取り組み</title>
-      <link>https://zenn.dev/genda_jp/articles/edafee2763d440</link>
-      <description>該当トピック: AI・生成AI全般（AI） / AIエージェント・AIコーディング（専門媒体: Zenn: AI）｜出典: Zenn: AI｜スコア 1.92</description>
-      <category>AI・生成AI全般</category>
-      <category>AIエージェント・AIコーディング</category>
-      <guid isPermaLink="false">06f3b0169c099a2d3ac628bc150602707d90760e</guid>
-      <pubDate>Fri, 04 Dec 2026 15:01:06 +0000</pubDate>
-      <source url="https://zenn.dev/topics/ai/feed">Zenn: AI</source>
-    </item>
-    <item>
-      <title>AI関連株とナスダック先物が下落、OpenAIの売上高「目標未達」報道──日本でもソフトバンクに波及</title>
-      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nUkJobFplVWVhTTRyY3hzSjI1NmU3bksxd3AtYUs0d1F0VXQ4QTBXSDBQYlVoX21IaGlkYXVESjFHR3NTVFpFU0hvZGlmeUJUaDB1LWpzVkc1QQ?oc=5</link>
-      <description>該当トピック: AI・生成AI全般（AI） / OpenAI・ChatGPT（OpenAI） / 経済・マーケット・企業（売上高, ソフトバンク）｜出典: Forbes JAPAN・Googleニュース経由｜同じ話題: 他1媒体（CoinDesk）｜スコア 1.78</description>
-      <category>AI・生成AI全般</category>
-      <category>OpenAI・ChatGPT</category>
-      <category>経済・マーケット・企業</category>
-      <guid isPermaLink="false">2706294752e6dc8f11811cd2dca189722e628888</guid>
-      <pubDate>Fri, 04 Dec 2026 22:00:00 +0000</pubDate>
-      <source url="https://news.google.com/rss/search?q=OpenAI+OR+ChatGPT+OR+%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3AI+OR+%E3%82%A2%E3%83%AB%E3%83%88%E3%83%9E%E3%83%B3+when%3A1d&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Forbes JAPAN</source>
-    </item>
-    <item>
-      <title>【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch</title>
-      <link>https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html</link>
-      <description>該当トピック: AI・生成AI全般（AI） / ガジェット・PC・電子工作（PC, カメラ）｜出典: PC Watch｜スコア 1.57</description>
-      <category>AI・生成AI全般</category>
-      <category>ガジェット・PC・電子工作</category>
-      <guid isPermaLink="false">11896e67b16cf8fb13740c4f233a5d53c8a6ff51</guid>
-      <pubDate>Fri, 04 Dec 2026 21:06:00 +0000</pubDate>
-      <source url="https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf">PC Watch</source>
-    </item>
-    <item>
-      <title>4日、TSMCの魏哲家会長（左）と起工式に臨むトランプ米大統領＝米フェニックス - TSMC米半導体投資16兆円増 CEOが発表、トランプ氏歓迎 - 写真・画像(1/1)</title>
-      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE5scUYzMFlkWFdGWkNHVW5tbDBZMWc4dm1BZDN3dnpjcUppcXQ4bW81RFJyZnVqeVU5OVU4ekVCVktOMHZwaThxc2NNeWZCUWc4ejc1dFpWZw?oc=5</link>
-      <description>該当トピック: 半導体・データセンター（半導体, TSMC） / 経済・マーケット・企業（投資）｜出典: 西日本新聞me・Googleニュース経由｜同じ話題: 他5媒体（中日新聞Web、佐賀新聞、共同通信 ほか）｜スコア 1.36</description>
-      <category>半導体・データセンター</category>
-      <category>経済・マーケット・企業</category>
-      <guid isPermaLink="false">503bcbafb37f00bdb97f2365a2b139d840cc9205</guid>
-      <pubDate>Sat, 05 Dec 2026 01:08:36 +0000</pubDate>
-      <source url="https://news.google.com/rss/search?q=%E3%82%A8%E3%83%8C%E3%83%93%E3%83%87%E3%82%A3%E3%82%A2+OR+%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+TSMC+OR+HBM+when%3A1d&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">西日本新聞me</source>
-    </item>
-    <item>
-      <title>Nintendo Switch 2のゲームカード用とみられるメモリ、価格が1年間で「最大約7倍」にまで高騰していた。キーカードとの“コスト格差”も報じられる - AUTOMATON</title>
-      <link>https://automaton-media.com/articles/newsjp/20261204-482873/</link>
-      <description>該当トピック: ゲーム（ゲーム, Nintendo, Nintendo Switch, Switch 2） / 半導体・データセンター（メモリ）｜出典: はてなブックマーク アニメとゲーム 人気｜同じ話題: 他2媒体（AUTOMATON、automaton-media.com）｜スコア 1.32</description>
-      <category>ゲーム</category>
-      <category>半導体・データセンター</category>
-      <guid isPermaLink="false">a63f59b70db1da192e3c48c31ad4f58dad53153c</guid>
-      <pubDate>Fri, 04 Dec 2026 10:57:25 +0000</pubDate>
-      <source url="https://b.hatena.ne.jp/hotentry/game.rss">はてなブックマーク アニメとゲーム 人気</source>
-    </item>
-    <item>
-      <title>エヌビディア、四半期報告提出延期か 株価9％安 | ロイター</title>
-      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxOYlpuX0pmWlVlNXBpU1Q5OC10ODFEbzc0bG1tTndoYzljQUxlRzJ6NEhCWTBvS0haLWtOaHhtR3JjbEE5aTVKOUZOejRjYUs5T1VXUDRxNDA5b1pnSnNQMzdGZUZVMnhFeDNHTEZKM0Z1eHZFdG9hOVRubnJCZC1laU5kVllxWl9Qd2x0LWNiNUw?oc=5</link>
-      <description>該当トピック: 半導体・データセンター（エヌビディア） / 経済・マーケット・企業（株価）｜出典: Reuters・Googleニュース経由｜同じ話題: 他4媒体（WSJ、ニューズウィーク日本版、ロイター ほか）｜スコア 1.04</description>
-      <category>半導体・データセンター</category>
-      <category>経済・マーケット・企業</category>
-      <guid isPermaLink="false">387c0fe91b50c02eab54b798fe6a6eea81a12048</guid>
-      <pubDate>Fri, 04 Dec 2026 16:12:02 +0000</pubDate>
-      <source url="https://news.google.com/rss/search?q=%E3%82%A8%E3%83%8C%E3%83%93%E3%83%87%E3%82%A3%E3%82%A2+OR+%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+TSMC+OR+HBM+when%3A1d&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Reuters</source>
-    </item>
-    <item>
-      <title>Appleではできなかった製品開発？ダイ氏がMetaを選んだ理由</title>
-      <link>https://iphone-mania.jp/apple-609580/</link>
-      <description>該当トピック: テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Apple, Meta）｜出典: iPhone Mania｜スコア 1.04</description>
-      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
-      <guid isPermaLink="false">f8a08ecb2cade959e1883de0747d40dd7279a943</guid>
-      <pubDate>Sat, 05 Dec 2026 00:56:50 +0000</pubDate>
-      <source url="https://iphone-mania.jp/feed/">iPhone Mania</source>
-    </item>
-    <item>
-      <title>Apple、一部のMac・iPad向け｢AppleCare+｣を月額100〜400円・年額1,000円〜4,000円値上げ</title>
-      <link>https://taisy0.com/2026/12/05/231325.html</link>
-      <description>該当トピック: テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Apple, iPad, Mac）｜出典: 気になる、記になる…｜スコア 1.04</description>
-      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
-      <guid isPermaLink="false">ecec6aa387a36c387e6f698273cdb41c612754aa</guid>
-      <pubDate>Sat, 05 Dec 2026 00:22:25 +0000</pubDate>
-      <source url="https://taisy0.com/feed">気になる、記になる…</source>
-    </item>
-    <item>
-      <title>Apple WatchへのTouch ID搭載実現が期待〜心電図測定も可能な特許出願</title>
-      <link>https://iphone-mania.jp/iwatch-609587/</link>
-      <description>該当トピック: テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）（Apple）｜出典: iPhone Mania｜スコア 1.02</description>
-      <category>テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）</category>
-      <guid isPermaLink="false">e5e14821c38d328bfc7c6eb1fb2e45b598fb6cb2</guid>
-      <pubDate>Sat, 05 Dec 2026 02:11:03 +0000</pubDate>
-      <source url="https://iphone-mania.jp/feed/">iPhone Mania</source>
-    </item>
-    <item>
-      <title>人類、月に住む 東京科学大学「宇宙超分野コンソーシアム」が始動</title>
-      <link>https://univ-journal.jp/column/20261003669/</link>
-      <description>該当トピック: 宇宙・科学研究（宇宙, 科学, NASA） / 健康・医療・生物（医療, 健康）｜出典: 大学ジャーナル｜同じ話題: 他1媒体（大学ジャーナルオンライン）｜スコア 0.83</description>
-      <category>宇宙・科学研究</category>
-      <category>健康・医療・生物</category>
-      <guid isPermaLink="false">00212b7ce40f4e4d600734b4664fa42bd1b5625c</guid>
-      <pubDate>Fri, 04 Dec 2026 22:00:36 +0000</pubDate>
-      <source url="https://univ-journal.jp/feed/">大学ジャーナル</source>
-    </item>
-    <item>
-      <title>『PUBG』生みの親によるゲーム開発スタジオ、すでに破産していた。『Prologue: Go Wayback!』無料化、レイオフまでするも実らず</title>
-      <link>https://automaton-media.com/articles/newsjp/20261205-482959/</link>
-      <description>該当トピック: ゲーム（ゲーム）｜出典: AUTOMATON｜スコア 0.71</description>
-      <category>ゲーム</category>
-      <guid isPermaLink="false">85d759a3390fcc1629859ccfb66b419666eed8ff</guid>
-      <pubDate>Sat, 05 Dec 2026 01:34:44 +0000</pubDate>
-      <source url="https://automaton-media.com/feed/">AUTOMATON</source>
-    </item>
-    <item>
-      <title>【エヌビディア】怒りに火、超党派で糾弾</title>
-      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLb3FMaVZRSzVNSEIyMUtXSk9QSktGbVk4TjdwTG45R1cya21OS2JnQXI4akpKTUdCbDRxZ1dSTmgyaXBrTnItX0Z0ZldDWFpLV1VjYjZnd3NwVlE?oc=5</link>
-      <description>該当トピック: 半導体・データセンター（エヌビディア）｜出典: 下野新聞社・Googleニュース経由｜同じ話題: 他4媒体（新潟日報、沖縄タイムス社、福井新聞社 ほか）｜スコア 0.66</description>
-      <category>半導体・データセンター</category>
-      <guid isPermaLink="false">a918ae745d11b6920dc65ef97eb876f5e36dfd95</guid>
-      <pubDate>Sat, 05 Dec 2026 01:21:07 +0000</pubDate>
-      <source url="https://news.google.com/rss/search?q=%E3%82%A8%E3%83%8C%E3%83%93%E3%83%87%E3%82%A3%E3%82%A2+OR+%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+TSMC+OR+HBM+when%3A1d&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">下野新聞社</source>
-    </item>
-    <item>
-      <title>トランプ氏、エヌビディアCEOを改めて擁護「犯罪的要素なかった」</title>
-      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iOVdaRElGakROdzNPcFAybWhvTlk1a01iZWJSY0xMWU9GRjY5YTNRc1dzaHFHVy0zRFVuamxyQ3EzM3NrOWhyU1dmQ0N4VjJrUXl6TNIBVEFVX3lxTE9iOVdaRElGakROdzNPcFAybWhvTlk1a01iZWJSY0xMWU9GRjY5YTNRc1dzaHFHVy0zRFVuamxyQ3EzM3NrOWhyU1dmQ0N4VjJrUXl6TA?oc=5</link>
-      <description>該当トピック: 半導体・データセンター（エヌビディア）｜出典: AFPBB News・Googleニュース経由｜同じ話題: 他2媒体（テレ朝NEWS、ＡＦＰ＝時事）｜スコア 0.58</description>
-      <category>半導体・データセンター</category>
-      <guid isPermaLink="false">58f6da5f8d326e1c35f2301e81a1870777791bf9</guid>
-      <pubDate>Sat, 05 Dec 2026 00:32:17 +0000</pubDate>
-      <source url="https://news.google.com/rss/search?q=%E3%82%A8%E3%83%8C%E3%83%93%E3%83%87%E3%82%A3%E3%82%A2+OR+%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+TSMC+OR+HBM+when%3A1d&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">AFPBB News</source>
-    </item>
-    <item>
-      <title>【佐藤優】仕事力に格差を生む「学力欠損」とは？ 社会人なら知っておくべき「使える知識」の学習方法</title>
-      <link>https://www.businessinsider.jp/article/250368-g/</link>
-      <description>該当トピック: 経済・マーケット・企業（投資）｜出典: Business Insider Japan｜スコア 0.57</description>
-      <category>経済・マーケット・企業</category>
-      <guid isPermaLink="false">7505d504cdeba393e0e127b21b044b04d38c9946</guid>
-      <pubDate>Fri, 04 Dec 2026 23:05:00 +0000</pubDate>
-      <source url="https://www.businessinsider.jp/feed/index.xml">Business Insider Japan</source>
-    </item>
-    <item>
-      <title>ロシアが低軌道通信衛星「ラスヴェット」の3回目の一括打ち上げを実施</title>
-      <link>https://sorae.info/ssn/20261204-soyuz-2-1b-rassvet.html</link>
-      <description>該当トピック: 宇宙・科学研究（衛星, 宇宙, ロケット）｜出典: sorae｜スコア 0.54</description>
-      <category>宇宙・科学研究</category>
-      <guid isPermaLink="false">cbc774baaab0fdff8b8d6f59b679281bb567e42c</guid>
-      <pubDate>Fri, 04 Dec 2026 02:56:58 +0000</pubDate>
-      <source url="https://sorae.info/feed">sorae</source>
-    </item>
-    <item>
-      <title>原点は「セーラームーン」！ディズニー最新作「ビリーと魔法のはじまり」監督インタビューが到着</title>
-      <link>https://animeanime.jp/article/2026/12/05/105361.html</link>
-      <description>該当トピック: 映画・アニメ・映像（ディズニー, 監督）｜出典: アニメ！アニメ！｜スコア 0.53</description>
-      <category>映画・アニメ・映像</category>
-      <guid isPermaLink="false">e0f0389f4472cba895e32715c4d1715609266878</guid>
-      <pubDate>Sat, 05 Dec 2026 01:00:03 +0000</pubDate>
-      <source url="https://animeanime.jp/rss/index.rdf">アニメ！アニメ！</source>
-    </item>
-    <item>
-      <title>新型キャンピングカー、軽自動車ベースで登場!!…土曜ニュースランキング</title>
-      <link>https://response.jp/article/2026/12/05/419835.html</link>
-      <description>該当トピック: クルマ・EV・ロボット・自動運転（自動車）｜出典: レスポンス｜スコア 0.44</description>
-      <category>クルマ・EV・ロボット・自動運転</category>
-      <guid isPermaLink="false">cc058f23715b6fda32b0885f993554376eddeacd</guid>
-      <pubDate>Sat, 05 Dec 2026 01:30:03 +0000</pubDate>
-      <source url="https://response.jp/rss/index.rdf">レスポンス</source>
-    </item>
-    <item>
-      <title>心臓の血管は「広げれば安心」？心筋梗塞や死のリスクに大差なし</title>
-      <link>https://nazology.kusuguru.co.jp/archives/215183</link>
-      <description>該当トピック: 健康・医療・生物（治療, 病気） / 宇宙・科学研究（研究チーム）｜出典: ナゾロジー｜スコア 0.41</description>
-      <category>健康・医療・生物</category>
-      <category>宇宙・科学研究</category>
-      <guid isPermaLink="false">9432584bc9907d5c4915ec4f3016f98f2f64fea7</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-      <source url="https://nazology.kusuguru.co.jp/feed">ナゾロジー</source>
-    </item>
-    <item>
-      <title>顧客データ基盤「Apache Unomi」に複数の脆弱性</title>
-      <link>https://www.security-next.com/193782</link>
-      <description>該当トピック: サイバーセキュリティ・プライバシー（脆弱性）｜出典: Security NEXT｜同じ話題: 他1媒体（ScanNetSecurity）｜スコア 0.23</description>
-      <category>サイバーセキュリティ・プライバシー</category>
-      <guid isPermaLink="false">0db4e4ad523d4eedffb45f10c491ada45ca13f36</guid>
-      <pubDate>Fri, 04 Dec 2026 12:05:17 +0000</pubDate>
-      <source url="https://www.security-next.com/feed">Security NEXT</source>
     </item>
   </channel>
 </rss>
