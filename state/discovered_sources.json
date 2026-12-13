@@ -166,14 +166,14 @@
  },
  "biz.chosun.com": {
   "publisher": "Chosunbiz",
-  "count": 3,
+  "count": 4,
   "first_seen": "2026-10-12",
   "examples": [
+   "韓国家計債務比率、30年目標に前倒し到達 半導体がGDP押し上げ",
    "Anthropic、企業向けAIでOpenAI逆転 開発支援がけん引",
-   "中国AIがNVIDIA最新GPU使用と米分析",
-   "エヌビディアがReflection AIに追加出資や買収検討中核人材確保も協議 - CHOSUNBIZ"
+   "中国AIがNVIDIA最新GPU使用と米分析"
   ],
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-12-13"
  },
  "47news.jp": {
   "publisher": "47news.jp",
@@ -185,6 +185,39 @@
    "【速報】エヌビディアCEO、女性幹部とも不倫か"
   ],
   "last_seen": "2026-12-11"
+ },
+ "newsdig.tbs.co.jp": {
+  "publisher": "TBS NEWS DIG",
+  "count": 3,
+  "first_seen": "2026-10-31",
+  "examples": [
+   "メタが湿地帯に“30兆円の賭け” 巨大データセンター投資のウラに「破格の税優遇」",
+   "【倒産】半導体製造装置の設計・製作業者が破産手続き開始決定 負債は約5000万円【帝国データバンク】",
+   "OpenAIが資金調達目標を100億ドル引き下げ、AI株安響く－FT紙"
+  ],
+  "last_seen": "2026-12-13"
+ },
+ "digitaltoday.co.kr": {
+  "publisher": "디지털투데이",
+  "count": 3,
+  "first_seen": "2026-10-02",
+  "examples": [
+   "英国原子力機関UKAEA、サイバー攻撃でMicrosoftの一部サービスに影響",
+   "Kakao、OpenAIとAI活用短編アニメ「それでも、ライアン」公開",
+   "AIエージェントの責任論、訴訟と当局調査に拡大 OpenAI提訴、FTCも調査へ"
+  ],
+  "last_seen": "2026-12-13"
+ },
+ "vietnam.vn": {
+  "publisher": "Vietnam.vn",
+  "count": 3,
+  "first_seen": "2026-11-13",
+  "examples": [
+   "xAIがOpenAIを提訴：米連邦裁判所は訴訟を2度却下、ファム・ハイ・ヒエウ博士は被告ではない。",
+   "世界のニュース、11月28日：OpenAIが企業秘密の不正使用でアップルを提訴、フランスの信用格付け見通しが「ネガティブ」に引き下げられる。",
+   "初期宇宙のこれまでで最も詳細なモデルが公開された。"
+  ],
+  "last_seen": "2026-12-13"
  },
  "bloomberg.com": {
   "publisher": "bloomberg.com",
@@ -296,26 +329,6 @@
   ],
   "last_seen": "2026-10-26"
  },
- "newsdig.tbs.co.jp": {
-  "publisher": "TBS NEWS DIG",
-  "count": 2,
-  "first_seen": "2026-10-31",
-  "examples": [
-   "【倒産】半導体製造装置の設計・製作業者が破産手続き開始決定 負債は約5000万円【帝国データバンク】",
-   "OpenAIが資金調達目標を100億ドル引き下げ、AI株安響く－FT紙"
-  ],
-  "last_seen": "2026-10-31"
- },
- "digitaltoday.co.kr": {
-  "publisher": "디지털투데이",
-  "count": 2,
-  "first_seen": "2026-10-02",
-  "examples": [
-   "Kakao、OpenAIとAI活用短編アニメ「それでも、ライアン」公開",
-   "AIエージェントの責任論、訴訟と当局調査に拡大 OpenAI提訴、FTCも調査へ"
-  ],
-  "last_seen": "2026-11-10"
- },
  "ledge.ai": {
   "publisher": "Ledge.ai",
   "count": 2,
@@ -365,16 +378,6 @@
    "エヌビディア フアンCEO解任へ準備 米紙報道 | NHKニュース"
   ],
   "last_seen": "2026-11-27"
- },
- "vietnam.vn": {
-  "publisher": "Vietnam.vn",
-  "count": 2,
-  "first_seen": "2026-11-13",
-  "examples": [
-   "世界のニュース、11月28日：OpenAIが企業秘密の不正使用でアップルを提訴、フランスの信用格付け見通しが「ネガティブ」に引き下げられる。",
-   "初期宇宙のこれまでで最も詳細なモデルが公開された。"
-  ],
-  "last_seen": "2026-11-28"
  },
  "ryukyushimpo.jp": {
   "publisher": "琉球新報デジタル",
@@ -1562,5 +1565,14 @@
    "ミャクミャク自動運転バス出発式 - 予約制、実証運行で万博技術体験"
   ],
   "last_seen": "2026-12-12"
+ },
+ "mk.co.kr": {
+  "publisher": "매일경제",
+  "count": 1,
+  "first_seen": "2026-12-13",
+  "examples": [
+   "1年で差は「33→9ポイント」に…サムスン電子、HBMシェアでSKハイニックスを猛追"
+  ],
+  "last_seen": "2026-12-13"
  }
 }

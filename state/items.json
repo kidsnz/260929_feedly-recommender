@@ -1,5 +1,787 @@
 [
  {
+  "title": "コードをAIエージェント向けのグラフにするgraphifyをオフラインで試したら、正確さと落とし穴の両方が見えた",
+  "link": "https://zenn.dev/matsushima_a/articles/day-074-graphify-offline-code-graph-mcp",
+  "source": "Zenn: Claude Code",
+  "via": "RSS",
+  "collector": "Zenn: Claude Code",
+  "feed_url": "https://zenn.dev/topics/claudecode/feed",
+  "domain": "zenn.dev",
+  "lang": "ja",
+  "score": 3.5737,
+  "published": "2026-12-13T03:12:18+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AI・生成AI全般": [
+    "AI"
+   ],
+   "AIエージェント・AIコーディング": [
+    "エージェント",
+    "AIエージェント",
+    "コーディング",
+    "Claude Code",
+    "Cursor"
+   ],
+   "Anthropic・Claude": [
+    "Claude",
+    "Claude Code"
+   ],
+   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
+    "Apple"
+   ]
+  },
+  "primary": "AIエージェント・AIコーディング",
+  "related": [
+   "Zenn: AI"
+  ]
+ },
+ {
+  "title": "AIエージェントの設定で本当に危ない19パターン — 無料診断ツールを作った",
+  "link": "https://zenn.dev/agent_safety_jp/articles/428d10475657f2",
+  "source": "Zenn: AI",
+  "via": "RSS",
+  "collector": "Zenn: AI",
+  "feed_url": "https://zenn.dev/topics/ai/feed",
+  "domain": "zenn.dev",
+  "lang": "ja",
+  "score": 3.2931,
+  "published": "2026-12-13T06:20:17+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AI・生成AI全般": [
+    "AI"
+   ],
+   "AIエージェント・AIコーディング": [
+    "エージェント",
+    "AIエージェント",
+    "Claude Code"
+   ],
+   "Anthropic・Claude": [
+    "Claude",
+    "Claude Code"
+   ],
+   "ガジェット・PC・電子工作": [
+    "PC"
+   ]
+  },
+  "primary": "AIエージェント・AIコーディング",
+  "related": []
+ },
+ {
+  "title": "コーディング月額プランを比較する（GLM、Kimi、Claude、DeepSeek）",
+  "link": "https://zenn.dev/sunsiyuan/articles/coding-plan-comparison-jp",
+  "source": "Zenn: Claude Code",
+  "via": "RSS",
+  "collector": "Zenn: Claude Code",
+  "feed_url": "https://zenn.dev/topics/claudecode/feed",
+  "domain": "zenn.dev",
+  "lang": "ja",
+  "score": 3.0417,
+  "published": "2026-12-13T04:11:19+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AIエージェント・AIコーディング": [
+    "コーディング",
+    "Claude Code",
+    "Codex"
+   ],
+   "AI・生成AI全般": [
+    "DeepSeek"
+   ],
+   "Anthropic・Claude": [
+    "Claude",
+    "Claude Code"
+   ],
+   "OpenAI・ChatGPT": [
+    "OpenAI",
+    "ChatGPT",
+    "Codex"
+   ]
+  },
+  "primary": "Anthropic・Claude",
+  "related": []
+ },
+ {
+  "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+  "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+  "source": "ITmedia AI+",
+  "via": "RSS",
+  "collector": "ITmedia AI+",
+  "feed_url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+  "domain": "itmedia.co.jp",
+  "lang": "ja",
+  "score": 3.0106,
+  "published": "2026-12-12T22:57:07+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AI・生成AI全般": [
+    "AI"
+   ],
+   "Anthropic・Claude": [
+    "Anthropic"
+   ],
+   "宇宙・科学研究": [
+    "論文",
+    "研究者"
+   ]
+  },
+  "primary": "AI・生成AI全般",
+  "related": [
+   "ITmedia",
+   "ITmedia NEWS",
+   "Infoseek",
+   "Yahoo!ニュース",
+   "はてなブックマーク IT 人気"
+  ]
+ },
+ {
+  "title": "AIエージェント導入の判断基準──任せていい仕事、まだ任せない仕事",
+  "link": "https://zenn.dev/aiwatch_jp/articles/agent-flow-adoption",
+  "source": "Zenn: Claude Code",
+  "via": "RSS",
+  "collector": "Zenn: Claude Code",
+  "feed_url": "https://zenn.dev/topics/claudecode/feed",
+  "domain": "zenn.dev",
+  "lang": "ja",
+  "score": 2.866,
+  "published": "2026-12-13T03:45:10+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AI・生成AI全般": [
+    "AI"
+   ],
+   "AIエージェント・AIコーディング": [
+    "エージェント",
+    "AIエージェント"
+   ]
+  },
+  "primary": "AIエージェント・AIコーディング",
+  "related": [
+   "Zenn: AI"
+  ]
+ },
+ {
+  "title": "自作ウィザードリィ風RPGをAIに46,477歩通しプレイさせたら、人間では気づけないバグが7つ見つかった話",
+  "link": "https://zenn.dev/kotax/articles/eltnia-ai-playtest-20261115",
+  "source": "Zenn: AI",
+  "via": "RSS",
+  "collector": "Zenn: AI",
+  "feed_url": "https://zenn.dev/topics/ai/feed",
+  "domain": "zenn.dev",
+  "lang": "ja",
+  "score": 2.7902,
+  "published": "2026-12-13T06:18:38+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AI・生成AI全般": [
+    "AI",
+    "Gemini"
+   ],
+   "AIエージェント・AIコーディング": [
+    "エージェント",
+    "AIエージェント"
+   ],
+   "ゲーム": [
+    "ゲーム"
+   ]
+  },
+  "primary": "AI・生成AI全般",
+  "related": []
+ },
+ {
+  "title": "Claude・GPT・GeminiにUI案を競わせたら、優勝案の目玉機能を4時間半後に消した",
+  "link": "https://zenn.dev/kazeharumichi/articles/78efc2bbd2153e",
+  "source": "Zenn: Claude Code",
+  "via": "RSS",
+  "collector": "Zenn: Claude Code",
+  "feed_url": "https://zenn.dev/topics/claudecode/feed",
+  "domain": "zenn.dev",
+  "lang": "ja",
+  "score": 2.6269,
+  "published": "2026-12-13T04:07:54+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AI・生成AI全般": [
+    "Gemini"
+   ],
+   "AIエージェント・AIコーディング": [
+    "専門媒体: Zenn: Claude Code"
+   ],
+   "Anthropic・Claude": [
+    "Claude"
+   ],
+   "OpenAI・ChatGPT": [
+    "GPT"
+   ]
+  },
+  "primary": "Anthropic・Claude",
+  "related": []
+ },
+ {
+  "title": "Teams の会話から、AI がチームの SharePoint を運営する「AI業務マネージャー」をさくらのAI Engine で作った",
+  "link": "https://zenn.dev/tamutamuzen/articles/teams-ai-task-manager-sakura",
+  "source": "Zenn: AI",
+  "via": "RSS",
+  "collector": "Zenn: AI",
+  "feed_url": "https://zenn.dev/topics/ai/feed",
+  "domain": "zenn.dev",
+  "lang": "ja",
+  "score": 2.3867,
+  "published": "2026-12-13T06:27:48+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AI・生成AI全般": [
+    "AI"
+   ],
+   "AIエージェント・AIコーディング": [
+    "専門媒体: Zenn: AI"
+   ],
+   "半導体・データセンター": [
+    "メモリ"
+   ]
+  },
+  "primary": "AI・生成AI全般",
+  "related": []
+ },
+ {
+  "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+  "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+  "source": "ITmedia AI+",
+  "via": "RSS",
+  "collector": "ITmedia AI+",
+  "feed_url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+  "domain": "itmedia.co.jp",
+  "lang": "ja",
+  "score": 2.2113,
+  "published": "2026-12-12T00:26:31+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AI・生成AI全般": [
+    "AI",
+    "AIモデル"
+   ],
+   "OpenAI・ChatGPT": [
+    "OpenAI",
+    "GPT",
+    "ChatGPT"
+   ],
+   "AIエージェント・AIコーディング": [
+    "コーディング"
+   ]
+  },
+  "primary": "OpenAI・ChatGPT",
+  "related": [
+   "ITmedia NEWS",
+   "Ledge.ai",
+   "innovaTopia",
+   "ニコニコニュース",
+   "千葉テレビ放送株式会社"
+  ]
+ },
+ {
+  "title": "AI同士が話せる仕組みをCloudflare Workersで1時間で作ってみた",
+  "link": "https://zenn.dev/tokusan/articles/ai-link-prototype",
+  "source": "Zenn: AI",
+  "via": "RSS",
+  "collector": "Zenn: AI",
+  "feed_url": "https://zenn.dev/topics/ai/feed",
+  "domain": "zenn.dev",
+  "lang": "ja",
+  "score": 2.0911,
+  "published": "2026-12-13T06:18:43+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AI・生成AI全般": [
+    "AI"
+   ],
+   "AIエージェント・AIコーディング": [
+    "専門媒体: Zenn: AI"
+   ]
+  },
+  "primary": "AI・生成AI全般",
+  "related": []
+ },
+ {
+  "title": "メタが湿地帯に“30兆円の賭け” 巨大データセンター投資のウラに「破格の税優遇」",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRMHpXOWVKNmdVZEZCc2d1Tk91Wl83RndSUnp6UG5mUWFxcTFBZW1FUFRFdmM5NWt2eTlaZmlzTk1iNVZRZ3lDNWRGWmJiSXJZTURJR3JIS3lFRXdlS3Vv?oc=5",
+  "source": "TBS NEWS DIG",
+  "via": "Googleニュース",
+  "collector": "Google: アップル OR グーグル OR メタ OR マイクロソフト OR アマゾン",
+  "feed_url": "https://news.google.com/rss/search?q=%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB+OR+%E3%82%B0%E3%83%BC%E3%82%B0%E3%83%AB+OR+%E3%83%A1%E3%82%BF+OR+%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88+OR+%E3%82%A2%E3%83%9E%E3%82%BE%E3%83%B3+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja",
+  "domain": "newsdig.tbs.co.jp",
+  "lang": "ja",
+  "score": 1.6809,
+  "published": "2026-12-13T06:15:23+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "半導体・データセンター": [
+    "データセンター"
+   ],
+   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
+    "メタ"
+   ],
+   "経済・マーケット・企業": [
+    "投資"
+   ]
+  },
+  "primary": "経済・マーケット・企業",
+  "related": [
+   "Infoseek",
+   "TBS CROSS DIG with Bloomberg",
+   "Yahoo!ニュース"
+  ]
+ },
+ {
+  "title": "ちょっとキモいのに不思議と癒やされる「ペットロボット」に、俺は夢中だ",
+  "link": "https://ascii.jp/elem/000/004/460/4460282/?rss",
+  "source": "ASCII.jp",
+  "via": "RSS",
+  "collector": "ASCII.jp",
+  "feed_url": "https://ascii.jp/rss.xml",
+  "domain": "ascii.jp",
+  "lang": "ja",
+  "score": 1.466,
+  "published": "2026-12-13T08:30:00+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "ガジェット・PC・電子工作": [
+    "カメラ",
+    "レビュー"
+   ],
+   "AI・生成AI全般": [
+    "AI"
+   ],
+   "クルマ・EV・ロボット・自動運転": [
+    "ロボット"
+   ]
+  },
+  "primary": "クルマ・EV・ロボット・自動運転",
+  "related": []
+ },
+ {
+  "title": "グラボ4枚差しの怪物マシンも！ AMDがイベント「AMD FAN FES 2026」で最速CPUや最新グラボを一挙展示",
+  "link": "https://ascii.jp/elem/000/004/460/4460428/?rss",
+  "source": "ASCII.jp",
+  "via": "RSS",
+  "collector": "ASCII.jp",
+  "feed_url": "https://ascii.jp/rss.xml",
+  "domain": "ascii.jp",
+  "lang": "ja",
+  "score": 1.4044,
+  "published": "2026-12-13T01:00:00+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "半導体・データセンター": [
+    "AMD",
+    "CPU"
+   ],
+   "AI・生成AI全般": [
+    "AI"
+   ],
+   "ガジェット・PC・電子工作": [
+    "グラボ"
+   ]
+  },
+  "primary": "半導体・データセンター",
+  "related": []
+ },
+ {
+  "title": "セールスフォースの四半期売上高が1.8兆円に拡大 スラックは協業ツールから｢エージェントのインフラ｣へ | 政治・経済・投資 | 東洋経済オンライン",
+  "link": "https://toyokeizai.net/articles/-/966923?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+  "source": "東洋経済オンライン",
+  "via": "RSS",
+  "collector": "東洋経済オンライン",
+  "feed_url": "https://toyokeizai.net/list/feed/rss",
+  "domain": "toyokeizai.net",
+  "lang": "ja",
+  "score": 1.3053,
+  "published": "2026-12-13T02:30:00+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AIエージェント・AIコーディング": [
+    "エージェント"
+   ],
+   "経済・マーケット・企業": [
+    "投資",
+    "売上高",
+    "決算"
+   ]
+  },
+  "primary": "経済・マーケット・企業",
+  "related": []
+ },
+ {
+  "title": "iPhone Duo 2とGalaxy Z Fold9が目指す方向性の違いが明らかに？",
+  "link": "https://iphone-mania.jp/android-610028/",
+  "source": "iPhone Mania",
+  "via": "RSS",
+  "collector": "iPhone Mania",
+  "feed_url": "https://iphone-mania.jp/feed/",
+  "domain": "iphone-mania.jp",
+  "lang": "ja",
+  "score": 1.1104,
+  "published": "2026-12-12T15:05:00+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
+    "iPhone"
+   ],
+   "半導体・データセンター": [
+    "Samsung"
+   ],
+   "ガジェット・PC・電子工作": [
+    "スマートフォン"
+   ]
+  },
+  "primary": "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）",
+  "related": []
+ },
+ {
+  "title": "xAIがOpenAIを提訴：米連邦裁判所は訴訟を2度却下、ファム・ハイ・ヒエウ博士は被告ではない。",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2d6T0tpWl8xVWVFRnNEQ1BadVRUUFFQSjAzRTZnWGlQbGl5Mnc1X3hxQ2N0bWsyNGlaV0ZQWm1pTENYaXhMNHZxbjBXRC1WMUY1dzcxUEp2UnBMX0dNRE5xd0VRYjVPdXU0SjdQeV9ZREVGNzJkNXRDZ2xsWF9DMGViNXFZaWg1Mzc4QjZGX0RTV3RZX0ROTHd4MjNEZ1gzbHltdDJmd0NnUjhZRDl5eHJhRlRiQW1FaWc?oc=5",
+  "source": "Vietnam.vn",
+  "via": "Googleニュース",
+  "collector": "Google: OpenAI OR ChatGPT OR オープンAI OR アルトマン",
+  "feed_url": "https://news.google.com/rss/search?q=OpenAI+OR+ChatGPT+OR+%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3AI+OR+%E3%82%A2%E3%83%AB%E3%83%88%E3%83%9E%E3%83%B3+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja",
+  "domain": "vietnam.vn",
+  "lang": "ja",
+  "score": 0.954,
+  "published": "2026-12-13T08:04:02+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "AI・生成AI全般": [
+    "xAI"
+   ],
+   "OpenAI・ChatGPT": [
+    "OpenAI"
+   ]
+  },
+  "primary": "OpenAI・ChatGPT",
+  "related": []
+ },
+ {
+  "title": "英国原子力機関UKAEA、サイバー攻撃でMicrosoftの一部サービスに影響",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHJHZ3VockRFSTJSMXJ6dXZMbUxuLU5iQ2E1Yk1nNHA0VVotT1p4OXRLQWdRVENudHdsZlVHZzEyT2N3aWxpc2xQM0ZxWlo1UFVWZHJJalkzcVU4NDJ3eEN0dFozVEl3aVlyUE9SSU5FNzdJMzhFOXZfVmhZWjlyNXdDUi1ReHphdlBOU3lLYU8yOUxoNm9aQXdTWDhIbUs1LURvazFXSm9TUWN1YnBMWFdjQXF0amc?oc=5",
+  "source": "디지털투데이",
+  "via": "Googleニュース",
+  "collector": "Google: サイバー攻撃 OR 脆弱性 OR ランサムウェア OR 情報漏えい",
+  "feed_url": "https://news.google.com/rss/search?q=%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E6%94%BB%E6%92%83+OR+%E8%84%86%E5%BC%B1%E6%80%A7+OR+%E3%83%A9%E3%83%B3%E3%82%B5%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2+OR+%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja",
+  "domain": "digitaltoday.co.kr",
+  "lang": "ja",
+  "score": 0.928,
+  "published": "2026-12-13T00:14:34+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
+    "Microsoft"
+   ],
+   "サイバーセキュリティ・プライバシー": [
+    "サイバー攻撃"
+   ]
+  },
+  "primary": "サイバーセキュリティ・プライバシー",
+  "related": [
+   "Infoseek",
+   "下野新聞社",
+   "中日新聞Web",
+   "佐賀新聞",
+   "大分合同新聞",
+   "ｄメニューニュース"
+  ]
+ },
+ {
+  "title": "スマホをお祓い、推しカラーの絵馬も！ アニメ・声優イベントの当選を願う“推し活”神社仏閣5選【2027年初詣】",
+  "link": "https://animeanime.jp/article/2026/12/13/105588.html",
+  "source": "アニメ！アニメ！",
+  "via": "RSS",
+  "collector": "アニメ！アニメ！",
+  "feed_url": "https://animeanime.jp/rss/index.rdf",
+  "domain": "animeanime.jp",
+  "lang": "ja",
+  "score": 0.9174,
+  "published": "2026-12-13T03:10:03+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "映画・アニメ・映像": [
+    "アニメ"
+   ],
+   "ガジェット・PC・電子工作": [
+    "スマホ"
+   ]
+  },
+  "primary": "映画・アニメ・映像",
+  "related": []
+ },
+ {
+  "title": "C smart、12月19日より｢MacBook｣シリーズが最大1.5万円オフとなるキャンペーンを実施へ",
+  "link": "https://taisy0.com/2026/12/13/231637.html",
+  "source": "気になる、記になる…",
+  "via": "RSS",
+  "collector": "気になる、記になる…",
+  "feed_url": "https://taisy0.com/feed",
+  "domain": "taisy0.com",
+  "lang": "ja",
+  "score": 0.8869,
+  "published": "2026-12-12T23:30:00+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
+    "MacBook",
+    "Apple",
+    "Mac"
+   ]
+  },
+  "primary": "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）",
+  "related": []
+ },
+ {
+  "title": "今週発売の新作ゲーム『白銀の城』『コマンドス オリジンズ デラックスエディション』『桃源暗鬼 Crimson Inferno』『THE FIRST ZOMBIE』他",
+  "link": "http://www.gamespark.jp/article/2026/12/13/176071.html",
+  "source": "Game*Spark",
+  "via": "RSS",
+  "collector": "Game*Spark",
+  "feed_url": "https://www.gamespark.jp/rss/index.rdf",
+  "domain": "gamespark.jp",
+  "lang": "ja",
+  "score": 0.8225,
+  "published": "2026-12-13T00:00:03+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "ゲーム": [
+    "ゲーム",
+    "新作ゲーム"
+   ]
+  },
+  "primary": "ゲーム",
+  "related": [
+   "au Webポータル",
+   "千葉テレビ放送株式会社",
+   "ｄメニューニュース"
+  ]
+ },
+ {
+  "title": "Apple TV 4K 2モデルの整備済製品が販売中〜仕様と販売価格を確認",
+  "link": "https://iphone-mania.jp/sale-610023/",
+  "source": "iPhone Mania",
+  "via": "RSS",
+  "collector": "iPhone Mania",
+  "feed_url": "https://iphone-mania.jp/feed/",
+  "domain": "iphone-mania.jp",
+  "lang": "ja",
+  "score": 0.7898,
+  "published": "2026-12-12T06:10:46+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
+    "Apple"
+   ]
+  },
+  "primary": "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）",
+  "related": []
+ },
+ {
+  "title": "“どうやって英語に”で話題となった淫語発見ゲー英語版『ウーマンコミュニケーション』完成！発売直後の検討から約3年でついに…My pen is dry | Game*Spark - 国内・海外ゲーム情報サイト",
+  "link": "https://www.gamespark.jp/article/2026/12/13/176070.html",
+  "source": "はてなブックマーク アニメとゲーム 人気",
+  "via": "RSS",
+  "collector": "はてなブックマーク アニメとゲーム 人気",
+  "feed_url": "https://b.hatena.ne.jp/hotentry/game.rss",
+  "domain": "gamespark.jp",
+  "lang": "ja",
+  "score": 0.7641,
+  "published": "2026-12-12T23:16:52+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "ゲーム": [
+    "ゲーム",
+    "Steam",
+    "インディーゲーム"
+   ]
+  },
+  "primary": "ゲーム",
+  "related": [
+   "Game*Spark",
+   "gamespark.jp"
+  ]
+ },
+ {
+  "title": "スペースX、「NROL-53」の打ち上げを実施 アメリカ国家偵察局の2026年最後のミッション",
+  "link": "https://sorae.info/ssn/20261213-nrol-53.html",
+  "source": "sorae",
+  "via": "RSS",
+  "collector": "sorae",
+  "feed_url": "https://sorae.info/feed",
+  "domain": "sorae.info",
+  "lang": "ja",
+  "score": 0.7455,
+  "published": "2026-12-13T05:39:56+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "宇宙・科学研究": [
+    "スペースX",
+    "宇宙",
+    "SpaceX",
+    "ロケット"
+   ]
+  },
+  "primary": "宇宙・科学研究",
+  "related": [
+   "ｄメニューニュース"
+  ]
+ },
+ {
+  "title": "1年で差は「33→9ポイント」に…サムスン電子、HBMシェアでSKハイニックスを猛追",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wYnpESldPdkotSmJYcGNfZTRHSkFoQnFlVkdRd19yT3ozbTNFME9aUUs4MVltOUY0MnJKU2dPN3FoeGZqT3dLZ0lWcmRIbTlheTVj?oc=5",
+  "source": "매일경제",
+  "via": "Googleニュース",
+  "collector": "Google: エヌビディア OR 半導体 OR TSMC OR HBM",
+  "feed_url": "https://news.google.com/rss/search?q=%E3%82%A8%E3%83%8C%E3%83%93%E3%83%87%E3%82%A3%E3%82%A2+OR+%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+TSMC+OR+HBM+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja",
+  "domain": "mk.co.kr",
+  "lang": "ja",
+  "score": 0.6527,
+  "published": "2026-12-13T06:22:27+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "半導体・データセンター": [
+    "SKハイニックス",
+    "ハイニックス",
+    "サムスン",
+    "HBM"
+   ]
+  },
+  "primary": "半導体・データセンター",
+  "related": [
+   "Chosunbiz",
+   "재경일보",
+   "조선일보"
+  ]
+ },
+ {
+  "title": "赤外線で見る地球 エウロパ・クリッパーが氷衛星探査に向けて予行演習",
+  "link": "https://sorae.info/space/20261212-europa-clipper-earth.html",
+  "source": "sorae",
+  "via": "RSS",
+  "collector": "sorae",
+  "feed_url": "https://sorae.info/feed",
+  "domain": "sorae.info",
+  "lang": "ja",
+  "score": 0.5518,
+  "published": "2026-12-12T12:28:43+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "宇宙・科学研究": [
+    "衛星",
+    "宇宙",
+    "NASA"
+   ]
+  },
+  "primary": "宇宙・科学研究",
+  "related": []
+ },
+ {
+  "title": "韓国家計債務比率、30年目標に前倒し到達 半導体がGDP押し上げ",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMFpqSUtOYzU4bWRtNFZMaEYtTnJaOEEwbU90V0ZFMlI5VlFjTFQ3UFZwN0d1MFdIeDlrQnduRkR3aGFCbzBkNzlZRndaZHRFcTFmT1kzMjFtVW9YMXZZNVNJUnRSRmVBYUhQWEcwXzREdW9NY195MXh2a2hnZnNSZ9IBlAFBVV95cUxNcTZhN2VlVjdPU2pBSGFPWEpPMUY5N3dTSEIxQml2YVdSQzZxQ1o5VUxzRm5idlVaNW9aUll5WGJTV2ZrSzFCMlFNcENIenpOWnhmajBQRUFtTEIxZDN2YmlIOGJNTmU0bzBRZ0VkaDNWZzhJa3RtczlkQjNOMTN5T2tYbGFTa2pva1NYLXptZXJ2a2lO?oc=5",
+  "source": "Chosunbiz",
+  "via": "Googleニュース",
+  "collector": "Google: エヌビディア OR 半導体 OR TSMC OR HBM",
+  "feed_url": "https://news.google.com/rss/search?q=%E3%82%A8%E3%83%8C%E3%83%93%E3%83%87%E3%82%A3%E3%82%A2+OR+%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+TSMC+OR+HBM+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja",
+  "domain": "biz.chosun.com",
+  "lang": "ja",
+  "score": 0.5483,
+  "published": "2026-12-13T05:58:00+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "半導体・データセンター": [
+    "半導体"
+   ]
+  },
+  "primary": "半導体・データセンター",
+  "related": [
+   "조선일보"
+  ]
+ },
+ {
+  "title": "スマホのバッテリー容量はついに1万2000mAhを突破 HONORから「WIN RT2」が登場",
+  "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news003.html",
+  "source": "ITmedia Mobile",
+  "via": "RSS",
+  "collector": "ITmedia Mobile",
+  "feed_url": "https://rss.itmedia.co.jp/rss/2.0/mobile.xml",
+  "domain": "itmedia.co.jp",
+  "lang": "ja",
+  "score": 0.5448,
+  "published": "2026-12-12T21:00:00+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "ガジェット・PC・電子工作": [
+    "スマホ"
+   ]
+  },
+  "primary": "ガジェット・PC・電子工作",
+  "related": []
+ },
+ {
+  "title": "鏡面ステンレスの個性派PCケースが2万円切りでデビュー！ 曲面OLED水冷の草分け「PANORAMA」には進化版V2も店頭に",
+  "link": "https://www.itmedia.co.jp/pcuser/articles/2612/12/news011.html",
+  "source": "ITmedia PC USER",
+  "via": "RSS",
+  "collector": "ITmedia PC USER",
+  "feed_url": "https://rss.itmedia.co.jp/rss/2.0/pcuser.xml",
+  "domain": "itmedia.co.jp",
+  "lang": "ja",
+  "score": 0.468,
+  "published": "2026-12-11T21:00:00+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "ガジェット・PC・電子工作": [
+    "PC"
+   ]
+  },
+  "primary": "ガジェット・PC・電子工作",
+  "related": []
+ },
+ {
+  "title": "FIA、上海で開催した「The FIA Awards Ceremony 2026」でトヨタGRとトヨタレーシングに加え豊田章男会長を表彰",
+  "link": "https://car.watch.impress.co.jp/docs/news/2164336.html",
+  "source": "Car Watch",
+  "via": "RSS",
+  "collector": "Car Watch",
+  "feed_url": "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf",
+  "domain": "car.watch.impress.co.jp",
+  "lang": "ja",
+  "score": 0.4301,
+  "published": "2026-12-12T20:05:00+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "クルマ・EV・ロボット・自動運転": [
+    "トヨタ",
+    "自動車"
+   ]
+  },
+  "primary": "クルマ・EV・ロボット・自動運転",
+  "related": []
+ },
+ {
+  "title": "ハムスターの細胞に藻のゲノムがほぼ丸ごと、黙ったまま居座っていた",
+  "link": "https://nazology.kusuguru.co.jp/archives/216404",
+  "source": "ナゾロジー",
+  "via": "RSS",
+  "collector": "ナゾロジー",
+  "feed_url": "https://nazology.kusuguru.co.jp/feed",
+  "domain": "nazology.kusuguru.co.jp",
+  "lang": "ja",
+  "score": 0.2697,
+  "published": "2026-12-13T07:30:00+00:00",
+  "selected_at": "2026-12-13T08:57:20+00:00",
+  "topics": {
+   "健康・医療・生物": [
+    "遺伝子"
+   ]
+  },
+  "primary": "健康・医療・生物",
+  "related": []
+ },
+ {
   "title": "Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場",
   "link": "https://pc.watch.impress.co.jp/docs/news/2164296.html",
   "source": "PC Watch",
@@ -4716,803 +5498,5 @@
    "Infoseek",
    "中央日報日本語版"
   ]
- },
- {
-  "title": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点",
-  "link": "https://japan.cnet.com/article/35255897/",
-  "source": "CNET Japan",
-  "via": "RSS",
-  "collector": "CNET Japan",
-  "feed_url": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
-  "domain": "japan.cnet.com",
-  "lang": "ja",
-  "score": 3.3883,
-  "published": "2026-12-06T00:44:00+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AI・生成AI全般": [
-    "AI"
-   ],
-   "OpenAI・ChatGPT": [
-    "OpenAI"
-   ],
-   "Anthropic・Claude": [
-    "Anthropic"
-   ],
-   "宇宙・科学研究": [
-    "量子",
-    "量子コンピューター"
-   ]
-  },
-  "primary": "OpenAI・ChatGPT",
-  "related": [
-   "Unite.AI",
-   "XenoSpectrum",
-   "Yahoo!ニュース",
-   "au Webポータル",
-   "千葉テレビ放送"
-  ]
- },
- {
-  "title": "AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス",
-  "link": "https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
-  "source": "Zenn: Claude Code",
-  "via": "RSS",
-  "collector": "Zenn: Claude Code",
-  "feed_url": "https://zenn.dev/topics/claudecode/feed",
-  "domain": "zenn.dev",
-  "lang": "ja",
-  "score": 3.351,
-  "published": "2026-12-05T15:38:33+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AI・生成AI全般": [
-    "AI",
-    "Gemini"
-   ],
-   "AIエージェント・AIコーディング": [
-    "エージェント",
-    "AIエージェント",
-    "コーディング"
-   ],
-   "Anthropic・Claude": [
-    "Claude",
-    "Opus",
-    "Fable"
-   ],
-   "ガジェット・PC・電子工作": [
-    "レビュー"
-   ]
-  },
-  "primary": "AIエージェント・AIコーディング",
-  "related": [
-   "Zenn: AI"
-  ]
- },
- {
-  "title": "最近のわたくし的AI事情：Geminiを使うようになってきた",
-  "link": "https://zenn.dev/yamadatt/articles/20261206-my-ai-usage-2026-12",
-  "source": "Zenn: AI",
-  "via": "RSS",
-  "collector": "Zenn: AI",
-  "feed_url": "https://zenn.dev/topics/ai/feed",
-  "domain": "zenn.dev",
-  "lang": "ja",
-  "score": 3.1746,
-  "published": "2026-12-05T21:00:05+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AI・生成AI全般": [
-    "AI",
-    "Gemini"
-   ],
-   "AIエージェント・AIコーディング": [
-    "GitHub Copilot",
-    "Copilot"
-   ],
-   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
-    "Google"
-   ],
-   "OpenAI・ChatGPT": [
-    "OpenAI"
-   ],
-   "Anthropic・Claude": [
-    "Anthropic"
-   ]
-  },
-  "primary": "AI・生成AI全般",
-  "related": []
- },
- {
-  "title": "課金APIキー無しでショート動画を作るAIエージェント向けツール autoclip を試した",
-  "link": "https://zenn.dev/matsushima_a/articles/day-067-autoclip-zero-api-key-video-clips",
-  "source": "Zenn: AI",
-  "via": "RSS",
-  "collector": "Zenn: AI",
-  "feed_url": "https://zenn.dev/topics/ai/feed",
-  "domain": "zenn.dev",
-  "lang": "ja",
-  "score": 3.0151,
-  "published": "2026-12-05T14:59:55+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AI・生成AI全般": [
-    "AI",
-    "LLM"
-   ],
-   "AIエージェント・AIコーディング": [
-    "エージェント",
-    "AIエージェント",
-    "コーディング",
-    "Claude Code",
-    "Codex",
-    "ローカルLLM",
-    "MCP"
-   ],
-   "Anthropic・Claude": [
-    "Claude",
-    "Claude Code"
-   ],
-   "OpenAI・ChatGPT": [
-    "Codex"
-   ]
-  },
-  "primary": "AIエージェント・AIコーディング",
-  "related": []
- },
- {
-  "title": "Claude Code の Stop フックで、承認したのに実行していない作業に気づいた —— 受信箱は空だった",
-  "link": "https://zenn.dev/ai_shihan/articles/7c7ef5e035fe17",
-  "source": "Zenn: Claude Code",
-  "via": "RSS",
-  "collector": "Zenn: Claude Code",
-  "feed_url": "https://zenn.dev/topics/claudecode/feed",
-  "domain": "zenn.dev",
-  "lang": "ja",
-  "score": 2.7399,
-  "published": "2026-12-05T17:36:31+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AI・生成AI全般": [
-    "AI"
-   ],
-   "AIエージェント・AIコーディング": [
-    "Claude Code"
-   ],
-   "Anthropic・Claude": [
-    "Claude",
-    "Claude Code"
-   ]
-  },
-  "primary": "Anthropic・Claude",
-  "related": [
-   "Zenn: AI"
-  ]
- },
- {
-  "title": "5大AIに「既出と被るな」とMCP活用案を継ぎ足しリレーさせた結果。llms.txt挙動と各AIの性格が浮き彫りに",
-  "link": "https://zenn.dev/meshu/articles/a75aeb3da0f655",
-  "source": "Zenn: AI",
-  "via": "RSS",
-  "collector": "Zenn: AI",
-  "feed_url": "https://zenn.dev/topics/ai/feed",
-  "domain": "zenn.dev",
-  "lang": "ja",
-  "score": 2.708,
-  "published": "2026-12-05T21:17:17+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AI・生成AI全般": [
-    "AI",
-    "Gemini",
-    "Grok"
-   ],
-   "AIエージェント・AIコーディング": [
-    "MCP"
-   ],
-   "OpenAI・ChatGPT": [
-    "ChatGPT"
-   ],
-   "ガジェット・PC・電子工作": [
-    "PC"
-   ]
-  },
-  "primary": "AI・生成AI全般",
-  "related": []
- },
- {
-  "title": "AIへの指示ファイルを目次にする設計：膨らむCLAUDE.mdやAGENTS.mdを短く保つための運用",
-  "link": "https://zenn.dev/genda_jp/articles/8b0774f25f12a6",
-  "source": "Zenn: Claude Code",
-  "via": "RSS",
-  "collector": "Zenn: Claude Code",
-  "feed_url": "https://zenn.dev/topics/claudecode/feed",
-  "domain": "zenn.dev",
-  "lang": "ja",
-  "score": 2.5905,
-  "published": "2026-12-05T15:01:05+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AI・生成AI全般": [
-    "AI"
-   ],
-   "AIエージェント・AIコーディング": [
-    "専門媒体: Zenn: Claude Code"
-   ],
-   "Anthropic・Claude": [
-    "Claude"
-   ]
-  },
-  "primary": "Anthropic・Claude",
-  "related": [
-   "Zenn: AI"
-  ]
- },
- {
-  "title": "アンソロピックとオープンAI、ネットの脆弱性発見 共同声明",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qRERCXzU5SXNrTEVMTzBvQkF6clcyRkNrMmpoc0JmejBXTVZQS0NFbWVQRmVUaWZMUE9UaU9uODR6OVVaMkd5TFhhNUMzU1k2QXhXTmZibmVyVHBHZ2NiMFgzUUs4dFBf?oc=5",
-  "source": "毎日新聞",
-  "via": "Googleニュース",
-  "collector": "Google: Anthropic OR Claude OR アンソロピック",
-  "feed_url": "https://news.google.com/rss/search?q=Anthropic+OR+Claude+OR+%E3%82%A2%E3%83%B3%E3%82%BD%E3%83%AD%E3%83%94%E3%83%83%E3%82%AF+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja",
-  "domain": "mainichi.jp",
-  "lang": "ja",
-  "score": 2.5353,
-  "published": "2026-12-06T00:28:40+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AI・生成AI全般": [
-    "AI"
-   ],
-   "Anthropic・Claude": [
-    "アンソロピック"
-   ],
-   "サイバーセキュリティ・プライバシー": [
-    "脆弱性"
-   ]
-  },
-  "primary": "AI・生成AI全般",
-  "related": [
-   "Dosya Haber",
-   "NHKニュース",
-   "Yahoo!ニュース",
-   "デイリースポーツ",
-   "下野新聞社",
-   "中日新聞Web",
-   "北海道新聞デジタル",
-   "千葉テレビ放送",
-   "南日本新聞",
-   "大分合同新聞",
-   "新潟日報",
-   "産経ニュース",
-   "西日本新聞me",
-   "ｄメニューニュース"
-  ]
- },
- {
-  "title": "ロボットに天文学的な投資が殺到する「ゴールドラッシュ」…VC、ビッグテック、AI企業も続々参戦",
-  "link": "https://www.businessinsider.jp/article/2612-robotics-gold-rush-physical-ai-investment/",
-  "source": "Business Insider Japan",
-  "via": "RSS",
-  "collector": "Business Insider Japan",
-  "feed_url": "https://www.businessinsider.jp/feed/index.xml",
-  "domain": "businessinsider.jp",
-  "lang": "ja",
-  "score": 2.1502,
-  "published": "2026-12-05T23:30:00+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AI・生成AI全般": [
-    "AI"
-   ],
-   "経済・マーケット・企業": [
-    "投資",
-    "資金調達"
-   ],
-   "クルマ・EV・ロボット・自動運転": [
-    "ロボット"
-   ]
-  },
-  "primary": "クルマ・EV・ロボット・自動運転",
-  "related": []
- },
- {
-  "title": "OpenAI「dots」の開放とエージェント分散化への不安",
-  "link": "https://www.watch.impress.co.jp/docs/topic/watchplus/2161795.html",
-  "source": "Impress Watch",
-  "via": "RSS",
-  "collector": "Impress Watch",
-  "feed_url": "https://www.watch.impress.co.jp/data/rss/1.0/ipw/feed.rdf",
-  "domain": "watch.impress.co.jp",
-  "lang": "ja",
-  "score": 2.0275,
-  "published": "2026-12-06T00:00:00+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AIエージェント・AIコーディング": [
-    "エージェント"
-   ],
-   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
-    "専門媒体: Impress Watch"
-   ],
-   "OpenAI・ChatGPT": [
-    "OpenAI"
-   ]
-  },
-  "primary": "OpenAI・ChatGPT",
-  "related": [
-   "Dosya Haber"
-  ]
- },
- {
-  "title": "AI画像のC2PA来歴をPythonで確認する：iTXtと署名順序の落とし穴",
-  "link": "https://zenn.dev/gospel/articles/c2pa-png-itxt-provenance-verify",
-  "source": "Zenn: AI",
-  "via": "RSS",
-  "collector": "Zenn: AI",
-  "feed_url": "https://zenn.dev/topics/ai/feed",
-  "domain": "zenn.dev",
-  "lang": "ja",
-  "score": 2.0271,
-  "published": "2026-12-05T20:07:34+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AI・生成AI全般": [
-    "AI",
-    "生成AI"
-   ],
-   "AIエージェント・AIコーディング": [
-    "専門媒体: Zenn: AI"
-   ]
-  },
-  "primary": "AI・生成AI全般",
-  "related": []
- },
- {
-  "title": "エージェントは「見回り」と「台帳」で仕事をする — 業務管理エージェント Kagari の運用実録",
-  "link": "https://zenn.dev/makoshino/articles/b1-kagari-ledger-patrol",
-  "source": "Zenn: Claude Code",
-  "via": "RSS",
-  "collector": "Zenn: Claude Code",
-  "feed_url": "https://zenn.dev/topics/claudecode/feed",
-  "domain": "zenn.dev",
-  "lang": "ja",
-  "score": 1.78,
-  "published": "2026-12-05T11:50:09+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "AIエージェント・AIコーディング": [
-    "エージェント"
-   ],
-   "AI・生成AI全般": [
-    "専門媒体: Zenn: Claude Code"
-   ]
-  },
-  "primary": "AIエージェント・AIコーディング",
-  "related": []
- },
- {
-  "title": "シャッター音のしないカメラアプリ「mute」が登場——純正カメラアプリに近いシンプルなUIで、｢iPhone Duo｣の両画面を使った撮影にも対応",
-  "link": "https://taisy0.com/2026/12/06/231346.html",
-  "source": "気になる、記になる…",
-  "via": "RSS",
-  "collector": "気になる、記になる…",
-  "feed_url": "https://taisy0.com/feed",
-  "domain": "taisy0.com",
-  "lang": "ja",
-  "score": 1.314,
-  "published": "2026-12-06T01:44:08+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
-    "iPhone"
-   ],
-   "ガジェット・PC・電子工作": [
-    "カメラ"
-   ]
-  },
-  "primary": "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）",
-  "related": []
- },
- {
-  "title": "Ryzen 7にRTX 5060 Ti、これで20万円切り！ レノボのゲーミングデスクトップPC「LOQ Tower」",
-  "link": "https://ascii.jp/elem/000/004/458/4458223/?rss",
-  "source": "ASCII.jp",
-  "via": "RSS",
-  "collector": "ASCII.jp",
-  "feed_url": "https://ascii.jp/rss.xml",
-  "domain": "ascii.jp",
-  "lang": "ja",
-  "score": 1.1814,
-  "published": "2026-12-05T23:00:00+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "ガジェット・PC・電子工作": [
-    "PC"
-   ],
-   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
-    "Amazon"
-   ],
-   "半導体・データセンター": [
-    "AMD"
-   ]
-  },
-  "primary": "ガジェット・PC・電子工作",
-  "related": []
- },
- {
-  "title": "16型・RTX 5060搭載なのに、厚さ2cm未満、重さ2kg切り！ GIGABYTEのゲーミングノートPCが約8万5000円引き",
-  "link": "https://ascii.jp/elem/000/004/458/4458214/?rss",
-  "source": "ASCII.jp",
-  "via": "RSS",
-  "collector": "ASCII.jp",
-  "feed_url": "https://ascii.jp/rss.xml",
-  "domain": "ascii.jp",
-  "lang": "ja",
-  "score": 1.1331,
-  "published": "2026-12-05T11:00:00+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "ガジェット・PC・電子工作": [
-    "PC",
-    "ノートPC",
-    "laptop"
-   ],
-   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
-    "Amazon"
-   ],
-   "半導体・データセンター": [
-    "GPU"
-   ]
-  },
-  "primary": "ガジェット・PC・電子工作",
-  "related": [
-   "ニコニコニュース"
-  ]
- },
- {
-  "title": "iPhone18の春発売は遅れる？量産1月説とメモリ高騰で値上げも",
-  "link": "https://iphone-mania.jp/iphone18-609626/",
-  "source": "iPhone Mania",
-  "via": "RSS",
-  "collector": "iPhone Mania",
-  "feed_url": "https://iphone-mania.jp/feed/",
-  "domain": "iphone-mania.jp",
-  "lang": "ja",
-  "score": 1.0205,
-  "published": "2026-12-05T15:18:13+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "半導体・データセンター": [
-    "メモリ"
-   ],
-   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
-    "専門媒体: iPhone Mania"
-   ]
-  },
-  "primary": "半導体・データセンター",
-  "related": []
- },
- {
-  "title": "Foxconnがサイバー攻撃被害で55GBのデータ流出〜未発表設計図は大丈夫？",
-  "link": "https://iphone-mania.jp/apple-609631/",
-  "source": "iPhone Mania",
-  "via": "RSS",
-  "collector": "iPhone Mania",
-  "feed_url": "https://iphone-mania.jp/feed/",
-  "domain": "iphone-mania.jp",
-  "lang": "ja",
-  "score": 0.968,
-  "published": "2026-12-05T21:30:00+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
-    "iPhone"
-   ],
-   "サイバーセキュリティ・プライバシー": [
-    "サイバー攻撃",
-    "ハッカー"
-   ]
-  },
-  "primary": "サイバーセキュリティ・プライバシー",
-  "related": []
- },
- {
-  "title": "iPhone DuoのApple Store受け取りが可能に！各店舗の状況【12/5】",
-  "link": "https://iphone-mania.jp/iphone18-609613/",
-  "source": "iPhone Mania",
-  "via": "RSS",
-  "collector": "iPhone Mania",
-  "feed_url": "https://iphone-mania.jp/feed/",
-  "domain": "iphone-mania.jp",
-  "lang": "ja",
-  "score": 0.9025,
-  "published": "2026-12-05T09:25:44+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
-    "Apple",
-    "iPhone"
-   ]
-  },
-  "primary": "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）",
-  "related": []
- },
- {
-  "title": "iPhone向け新作壁紙が公開〜丘陵の起伏を抽象的にデザインした全18種",
-  "link": "https://iphone-mania.jp/funny-609638/",
-  "source": "iPhone Mania",
-  "via": "RSS",
-  "collector": "iPhone Mania",
-  "feed_url": "https://iphone-mania.jp/feed/",
-  "domain": "iphone-mania.jp",
-  "lang": "ja",
-  "score": 0.858,
-  "published": "2026-12-05T16:44:01+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）": [
-    "iPhone"
-   ]
-  },
-  "primary": "テック大手（Google・Apple・Meta・Amazon・Microsoft ほか）",
-  "related": []
- },
- {
-  "title": "今週発売の新作ゲーム『進撃の巨人3』『レイトン教授と蒸気の新世界』『Path of Exile 2』『ガンズ・オブ・エスカトン』他",
-  "link": "http://www.gamespark.jp/article/2026/12/06/175731.html",
-  "source": "Game*Spark",
-  "via": "RSS",
-  "collector": "Game*Spark",
-  "feed_url": "https://www.gamespark.jp/rss/index.rdf",
-  "domain": "gamespark.jp",
-  "lang": "ja",
-  "score": 0.8227,
-  "published": "2026-12-06T00:00:03+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "ゲーム": [
-    "ゲーム",
-    "新作ゲーム"
-   ]
-  },
-  "primary": "ゲーム",
-  "related": [
-   "千葉テレビ放送",
-   "ｄメニューニュース"
-  ]
- },
- {
-  "title": "スペースX、アメリカ国家偵察局の「NROL-132」を実施 低軌道衛星群で16回目",
-  "link": "https://sorae.info/ssn/20261206-nrol-132.html",
-  "source": "sorae",
-  "via": "RSS",
-  "collector": "sorae",
-  "feed_url": "https://sorae.info/feed",
-  "domain": "sorae.info",
-  "lang": "ja",
-  "score": 0.7677,
-  "published": "2026-12-06T01:44:33+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "宇宙・科学研究": [
-    "スペースX",
-    "衛星",
-    "宇宙",
-    "SpaceX",
-    "ロケット"
-   ]
-  },
-  "primary": "宇宙・科学研究",
-  "related": [
-   "sorae 宇宙へのポータルサイト"
-  ]
- },
- {
-  "title": "『夏のうちに、クラスメイトをカルト教団から救いたい』はなぜ話題に？実況やSNSで注目集める無料ノベルゲーム【特集】",
-  "link": "http://www.gamespark.jp/article/2026/12/06/175730.html",
-  "source": "Game*Spark",
-  "via": "RSS",
-  "collector": "Game*Spark",
-  "feed_url": "https://www.gamespark.jp/rss/index.rdf",
-  "domain": "gamespark.jp",
-  "lang": "ja",
-  "score": 0.7024,
-  "published": "2026-12-05T23:00:03+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "ゲーム": [
-    "ゲーム"
-   ]
-  },
-  "primary": "ゲーム",
-  "related": []
- },
- {
-  "title": "スペースX、カナダMDA Spaceの地球観測衛星「CHORUS」を打ち上げ",
-  "link": "https://sorae.info/ssn/20261205-mda-chorus.html",
-  "source": "sorae",
-  "via": "RSS",
-  "collector": "sorae",
-  "feed_url": "https://sorae.info/feed",
-  "domain": "sorae.info",
-  "lang": "ja",
-  "score": 0.6928,
-  "published": "2026-12-05T07:39:33+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "宇宙・科学研究": [
-    "スペースX",
-    "衛星",
-    "宇宙",
-    "SpaceX",
-    "ロケット"
-   ]
-  },
-  "primary": "宇宙・科学研究",
-  "related": [
-   "sorae 宇宙へのポータルサイト",
-   "ｄメニューニュース"
-  ]
- },
- {
-  "title": "《エヌビディア･フアンCEO》表情と仕草ににじみ出た｢言葉には出なかった本音｣…眉や目､口元､手の動きから読む\"心理\" | ライフ | 東洋経済オンライン",
-  "link": "https://toyokeizai.net/articles/-/966837?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-  "source": "東洋経済オンライン",
-  "via": "RSS",
-  "collector": "東洋経済オンライン",
-  "feed_url": "https://toyokeizai.net/list/feed/rss",
-  "domain": "toyokeizai.net",
-  "lang": "ja",
-  "score": 0.6371,
-  "published": "2026-12-05T21:05:00+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "半導体・データセンター": [
-    "エヌビディア",
-    "半導体"
-   ]
-  },
-  "primary": "半導体・データセンター",
-  "related": [
-   "Yahoo!ニュース"
-  ]
- },
- {
-  "title": "マイケル・バーリが選ぶ、波乱相場で頼りになる市場の12の「将軍」銘柄",
-  "link": "https://www.businessinsider.jp/article/2612-michael-burry-ranks-safe-defensive-stocks-ai-cybersecurity-banks-aapl/",
-  "source": "Business Insider Japan",
-  "via": "RSS",
-  "collector": "Business Insider Japan",
-  "feed_url": "https://www.businessinsider.jp/feed/index.xml",
-  "domain": "businessinsider.jp",
-  "lang": "ja",
-  "score": 0.6041,
-  "published": "2026-12-05T08:30:00+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "経済・マーケット・企業": [
-    "相場",
-    "株式",
-    "投資"
-   ]
-  },
-  "primary": "経済・マーケット・企業",
-  "related": []
- },
- {
-  "title": "エヌビディアＣＥＯ、議会聴取で「覚えていない」138回",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZzdQbXJEekdPa0lNZDRpcjJ4UWF0Zi1BaDRERHVPVk1ESnlSc3h6U1lyNER5RllqY3lMRFl2eFgweklLTktjY1JNUXdCUExINjBkRUx3Qi1KVDdPR0NFTmlRNzl1T3hDeVV5d0JZV0FCYkNSRXBPbTdGWlhBRWs?oc=5",
-  "source": "Reuters",
-  "via": "Googleニュース",
-  "collector": "Google: エヌビディア OR 半導体 OR TSMC OR HBM",
-  "feed_url": "https://news.google.com/rss/search?q=%E3%82%A8%E3%83%8C%E3%83%93%E3%83%87%E3%82%A3%E3%82%A2+OR+%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+TSMC+OR+HBM+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja",
-  "domain": "reuters.com",
-  "lang": "ja",
-  "score": 0.5566,
-  "published": "2026-12-05T06:21:43+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "半導体・データセンター": [
-    "エヌビディア"
-   ]
-  },
-  "primary": "半導体・データセンター",
-  "related": [
-   "Yahoo!ニュース",
-   "ニューズウィーク日本版",
-   "ロイター",
-   "時事ドットコム"
-  ]
- },
- {
-  "title": "少数精鋭の組織だからこそ､社員には｢事務は作業であって仕事ではない。仕事とは考え抜くこと｣と伝えている | 政治・経済・投資 | 東洋経済オンライン",
-  "link": "https://toyokeizai.net/articles/-/966608?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-  "source": "東洋経済オンライン",
-  "via": "RSS",
-  "collector": "東洋経済オンライン",
-  "feed_url": "https://toyokeizai.net/list/feed/rss",
-  "domain": "toyokeizai.net",
-  "lang": "ja",
-  "score": 0.514,
-  "published": "2026-12-05T23:00:00+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "経済・マーケット・企業": [
-    "投資"
-   ]
-  },
-  "primary": "経済・マーケット・企業",
-  "related": []
- },
- {
-  "title": "『映画ドラえもん のび太の蒸気時間車』主題歌アーティスト＆本ポスター解禁",
-  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zWlhCMWJqRVQydFBBbEJMRnByWjFCcGZCQ09KNDRYczFmNm90djhHMDZ0R0FrSENfa0ljMnF6Q3ZIZlFKMWZvQllxUEE?oc=5",
-  "source": "映画情報どっとこむ",
-  "via": "Googleニュース",
-  "collector": "Google: 映画 OR アニメ OR 実写化",
-  "feed_url": "https://news.google.com/rss/search?q=%E6%98%A0%E7%94%BB+OR+%E3%82%A2%E3%83%8B%E3%83%A1+OR+%E5%AE%9F%E5%86%99%E5%8C%96+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja",
-  "domain": "eigajoho.com",
-  "lang": "ja",
-  "score": 0.4431,
-  "published": "2026-12-05T22:31:56+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "映画・アニメ・映像": [
-    "映画"
-   ]
-  },
-  "primary": "映画・アニメ・映像",
-  "related": [
-   "MANTANWEB",
-   "UNIVERSAL MUSIC JAPAN",
-   "オリコン",
-   "テレビ朝日",
-   "ドラえもん公式サイト｜ドラえもんチャンネル"
-  ]
- },
- {
-  "title": "「かなりデザインいいな」三菱の新型EV『ASX VR-e』がSNSで話題に！「日本にも入れて」の声も",
-  "link": "https://response.jp/article/2026/12/05/419843.html",
-  "source": "レスポンス",
-  "via": "RSS",
-  "collector": "レスポンス",
-  "feed_url": "https://response.jp/rss/index.rdf",
-  "domain": "response.jp",
-  "lang": "ja",
-  "score": 0.4385,
-  "published": "2026-12-05T06:00:03+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "クルマ・EV・ロボット・自動運転": [
-    "EV"
-   ]
-  },
-  "primary": "クルマ・EV・ロボット・自動運転",
-  "related": [
-   "Yahoo!ニュース",
-   "レスポンス（Response.jp）"
-  ]
- },
- {
-  "title": "「高血圧の手前」でも血管には脂のかたまりが増えていた",
-  "link": "https://nazology.kusuguru.co.jp/archives/215493",
-  "source": "ナゾロジー",
-  "via": "RSS",
-  "collector": "ナゾロジー",
-  "feed_url": "https://nazology.kusuguru.co.jp/feed",
-  "domain": "nazology.kusuguru.co.jp",
-  "lang": "ja",
-  "score": 0.2791,
-  "published": "2026-12-05T09:00:00+00:00",
-  "selected_at": "2026-12-06T01:59:46+00:00",
-  "topics": {
-   "健康・医療・生物": [
-    "健康",
-    "病気"
-   ]
-  },
-  "primary": "健康・医療・生物",
-  "related": []
  }
 ]
