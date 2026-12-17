@@ -459,6 +459,16 @@
   ],
   "last_seen": "2026-12-11"
  },
+ "japan.cnet.com": {
+  "publisher": "japan.cnet.com",
+  "count": 2,
+  "first_seen": "2026-10-28",
+  "examples": [
+   "「Claudeでログイン」始動 22サービスのプラグインに対応 ログインの手間低減",
+   "OpenAI、「計算の難しさ」に関する長年の予想を覆す成果を得られたと発表"
+  ],
+  "last_seen": "2026-12-17"
+ },
  "thecanadianpressnews.ca": {
   "publisher": "thecanadianpressnews.ca",
   "count": 1,
@@ -1248,15 +1258,6 @@
   "first_seen": "2026-10-28",
   "examples": [
    "Meta、AIエージェント「Muse」を日本で提供開始｜Claudeのスキルを渡してみた"
-  ],
-  "last_seen": "2026-10-28"
- },
- "japan.cnet.com": {
-  "publisher": "japan.cnet.com",
-  "count": 1,
-  "first_seen": "2026-10-28",
-  "examples": [
-   "OpenAI、「計算の難しさ」に関する長年の予想を覆す成果を得られたと発表"
   ],
   "last_seen": "2026-10-28"
  },
