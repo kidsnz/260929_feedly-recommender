@@ -1,14 +1,14 @@
 {
  "news.yahoo.co.jp": {
   "publisher": "テクノエッジ",
-  "count": 20,
+  "count": 21,
   "first_seen": "2026-10-20",
   "examples": [
+   "「歴史に残る政界疑獄事件に発展する可能性」エヌビディアCEO辞任騒動の本質は〈不倫疑惑〉でも〈ハニートラップ〉でもない",
    "中国、衛星から地上発射ミサイルを迎撃…「初の宇宙兵器実験」 (中央日報日本語版)",
-   "フアン氏は先端半導体開発に専念を、トランプ氏 エヌビディア調査巡り",
-   "初の外国人飛行士、地球に帰還 中国宇宙船に搭乗、パキスタン人"
+   "フアン氏は先端半導体開発に専念を、トランプ氏 エヌビディア調査巡り"
   ],
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-19"
  },
  "reuters.com": {
   "publisher": "reuters.com",
@@ -218,6 +218,17 @@
    "初期宇宙のこれまでで最も詳細なモデルが公開された。"
   ],
   "last_seen": "2026-12-13"
+ },
+ "abema.tv": {
+  "publisher": "ABEMA",
+  "count": 3,
+  "first_seen": "2026-11-27",
+  "examples": [
+   "エヌビディア半導体チップ、台湾で盗まれ流出か 従業員関与し中国へ流出？",
+   "アメリカ・タイム誌 「今年の人」に「アンソロピック」ダリオ・アモデイCEO",
+   "トランプ大統領の投資口座でエヌビディア株44回取引 今年1～9月 BBC報道"
+  ],
+  "last_seen": "2026-12-19"
  },
  "bloomberg.com": {
   "publisher": "bloomberg.com",
@@ -449,16 +460,6 @@
   ],
   "last_seen": "2026-12-09"
  },
- "abema.tv": {
-  "publisher": "ABEMA",
-  "count": 2,
-  "first_seen": "2026-11-27",
-  "examples": [
-   "アメリカ・タイム誌 「今年の人」に「アンソロピック」ダリオ・アモデイCEO",
-   "トランプ大統領の投資口座でエヌビディア株44回取引 今年1～9月 BBC報道"
-  ],
-  "last_seen": "2026-12-11"
- },
  "japan.cnet.com": {
   "publisher": "japan.cnet.com",
   "count": 2,
@@ -468,6 +469,26 @@
    "OpenAI、「計算の難しさ」に関する長年の予想を覆す成果を得られたと発表"
   ],
   "last_seen": "2026-12-17"
+ },
+ "ganganonline.com": {
+  "publisher": "ganganonline.com",
+  "count": 2,
+  "first_seen": "2026-10-11",
+  "examples": [
+   "ブルーアーカイブ ゲーム開発部だいぼうけん! 第44話 非常にダルいもういいわい (原作／ブルーアーカイブ 漫画／水あさと) | ガンガンONLINE",
+   "ブルーアーカイブ ゲーム開発部だいぼうけん! 42話 (原作／ブルーアーカイブ 漫画／水あさと) | ガンガンONLINE"
+  ],
+  "last_seen": "2026-12-19"
+ },
+ "news.ntv.co.jp": {
+  "publisher": "日テレNEWS NNN",
+  "count": 2,
+  "first_seen": "2026-11-06",
+  "examples": [
+   "米商務省、日本企業3社など輸出規制の対象に追加 “AIに使われる高度な半導体などの横流しに関与した”",
+   "日経平均株価6万円を割る 一時4000円超下落 AI・半導体株中心に売り広がる（2026年11月5日掲載）｜日テレNEWS NNN"
+  ],
+  "last_seen": "2026-12-19"
  },
  "thecanadianpressnews.ca": {
   "publisher": "thecanadianpressnews.ca",
@@ -754,15 +775,6 @@
   "first_seen": "2026-10-11",
   "examples": [
    "A timeline of developments in AI safety since the attack on Hugging Face"
-  ],
-  "last_seen": "2026-10-11"
- },
- "ganganonline.com": {
-  "publisher": "ganganonline.com",
-  "count": 1,
-  "first_seen": "2026-10-11",
-  "examples": [
-   "ブルーアーカイブ ゲーム開発部だいぼうけん! 42話 (原作／ブルーアーカイブ 漫画／水あさと) | ガンガンONLINE"
   ],
   "last_seen": "2026-10-11"
  },
@@ -1279,15 +1291,6 @@
   ],
   "last_seen": "2026-11-04"
  },
- "news.ntv.co.jp": {
-  "publisher": "日テレNEWS NNN",
-  "count": 1,
-  "first_seen": "2026-11-06",
-  "examples": [
-   "日経平均株価6万円を割る 一時4000円超下落 AI・半導体株中心に売り広がる（2026年11月5日掲載）｜日テレNEWS NNN"
-  ],
-  "last_seen": "2026-11-06"
- },
  "okinawatimes.co.jp": {
   "publisher": "沖縄タイムス社",
   "count": 1,
@@ -1600,6 +1603,15 @@
   "first_seen": "2026-12-19",
   "examples": [
    "エヌビディアの半導体チップ、台湾企業の工場で盗まれる 台湾メディア"
+  ],
+  "last_seen": "2026-12-19"
+ },
+ "ai.freelance-job.com": {
+  "publisher": "ai.freelance-job.com",
+  "count": 1,
+  "first_seen": "2026-12-19",
+  "examples": [
+   "MistralがNVIDIAと共同開発した「Mistral 5」— 中国勢（DeepSeek・Qwen・Kimi）に欧州から初の本格対抗モデルが登場"
   ],
   "last_seen": "2026-12-19"
  }
