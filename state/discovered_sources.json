@@ -12,14 +12,14 @@
  },
  "reuters.com": {
   "publisher": "reuters.com",
-  "count": 16,
+  "count": 17,
   "first_seen": "2026-09-30",
   "examples": [
+   "米国株式市場＝3日続伸、半導体株は買い一服 マイクロンの需要懸念受け",
    "オープンＡＩが主力モデル改良版発表 アンソロピックに対抗",
-   "中国航空宇宙ショー、戦闘機から人型兵士ロボットまで披露へ",
-   "エヌビディアＣＥＯ、議会聴取で「覚えていない」138回"
+   "中国航空宇宙ショー、戦闘機から人型兵士ロボットまで披露へ"
   ],
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-19"
  },
  "unite.ai": {
   "publisher": "Unite.AI",
@@ -1575,5 +1575,32 @@
    "1年で差は「33→9ポイント」に…サムスン電子、HBMシェアでSKハイニックスを猛追"
   ],
   "last_seen": "2026-12-13"
+ },
+ "scketto.com": {
+  "publisher": "Scketto",
+  "count": 1,
+  "first_seen": "2026-12-19",
+  "examples": [
+   "MetaのパーソナルAIエージェント「Muse」日本初ポップアップイベント「Meet your Muse」が2026年12月23日〜27日に六本木ヒルズアリーナで開催！入場無料、Jollyのおうちやカプセルトイ、フォトエリアも"
+  ],
+  "last_seen": "2026-12-19"
+ },
+ "news.lavx.hu": {
+  "publisher": "news.lavx.hu",
+  "count": 1,
+  "first_seen": "2026-12-19",
+  "examples": [
+   "OpenAI、iPhoneおよびAndroidのChatGPT Voiceに全二重動画機能を導入"
+  ],
+  "last_seen": "2026-12-19"
+ },
+ "tver.jp": {
+  "publisher": "TVer",
+  "count": 1,
+  "first_seen": "2026-12-19",
+  "examples": [
+   "エヌビディアの半導体チップ、台湾企業の工場で盗まれる 台湾メディア"
+  ],
+  "last_seen": "2026-12-19"
  }
 }
