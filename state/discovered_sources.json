@@ -230,6 +230,17 @@
   ],
   "last_seen": "2026-12-19"
  },
+ "shimotsuke.co.jp": {
+  "publisher": "下野新聞社",
+  "count": 3,
+  "first_seen": "2026-11-30",
+  "examples": [
+   "エヌビディア、緊急時体制",
+   "【エヌビディア】怒りに火、超党派で糾弾",
+   "【サイバー攻撃】個人情報、闇サイトで売買"
+  ],
+  "last_seen": "2026-12-23"
+ },
  "bloomberg.com": {
   "publisher": "bloomberg.com",
   "count": 2,
@@ -430,16 +441,6 @@
   ],
   "last_seen": "2026-12-05"
  },
- "shimotsuke.co.jp": {
-  "publisher": "下野新聞社",
-  "count": 2,
-  "first_seen": "2026-11-30",
-  "examples": [
-   "【エヌビディア】怒りに火、超党派で糾弾",
-   "【サイバー攻撃】個人情報、闇サイトで売買"
-  ],
-  "last_seen": "2026-12-05"
- },
  "mainichi.jp": {
   "publisher": "毎日新聞",
   "count": 2,
@@ -489,6 +490,16 @@
    "日経平均株価6万円を割る 一時4000円超下落 AI・半導体株中心に売り広がる（2026年11月5日掲載）｜日テレNEWS NNN"
   ],
   "last_seen": "2026-12-19"
+ },
+ "cnn.co.jp": {
+  "publisher": "cnn.co.jp",
+  "count": 2,
+  "first_seen": "2026-11-27",
+  "examples": [
+   "スペースX、宇宙船スターシップを発射台で「キャッチ」 ブースターと合わせ完全回収に初成功",
+   "米、スペースXに衛星100万基の配備承認 宇宙にAIデータセンター構築へ"
+  ],
+  "last_seen": "2026-12-23"
  },
  "thecanadianpressnews.ca": {
   "publisher": "thecanadianpressnews.ca",
@@ -1471,15 +1482,6 @@
   ],
   "last_seen": "2026-11-24"
  },
- "cnn.co.jp": {
-  "publisher": "cnn.co.jp",
-  "count": 1,
-  "first_seen": "2026-11-27",
-  "examples": [
-   "米、スペースXに衛星100万基の配備承認 宇宙にAIデータセンター構築へ"
-  ],
-  "last_seen": "2026-11-27"
- },
  "news.infoseek.co.jp": {
   "publisher": "Infoseek",
   "count": 1,
@@ -1623,5 +1625,14 @@
    "米上院、半導体規制法案を可決 エヌビディア問題受け"
   ],
   "last_seen": "2026-12-21"
+ },
+ "asahi.com": {
+  "publisher": "朝日新聞",
+  "count": 1,
+  "first_seen": "2026-12-23",
+  "examples": [
+   "宇宙の安全守る防衛省の衛星、2月27日にH3ロケットで打ち上げへ"
+  ],
+  "last_seen": "2026-12-23"
  }
 }
