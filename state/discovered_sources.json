@@ -76,6 +76,17 @@
   ],
   "last_seen": "2026-12-24"
  },
+ "topics.smt.docomo.ne.jp": {
+  "publisher": "ｄメニューニュース",
+  "count": 6,
+  "first_seen": "2026-10-06",
+  "examples": [
+   "韓国ソウル大に半導体契約学科、サムスンとSKが支援＝ネットは批判「就職のための大学か」",
+   "Q. 「情報漏えいのお知らせ」メールが“詐欺”の可能性はありますか？ 偽メールを見抜くポイントは？",
+   "米国株式市場＝続落、エヌビディア決算・アンソロピック上場控え"
+  ],
+  "last_seen": "2026-12-28"
+ },
  "xenospectrum.com": {
   "publisher": "XenoSpectrum",
   "count": 5,
@@ -97,17 +108,6 @@
    "AIエージェントで共通規格の対応拡大 エヌビディア、マイクロソフトなど4社協力"
   ],
   "last_seen": "2026-12-15"
- },
- "topics.smt.docomo.ne.jp": {
-  "publisher": "ｄメニューニュース",
-  "count": 5,
-  "first_seen": "2026-10-06",
-  "examples": [
-   "Q. 「情報漏えいのお知らせ」メールが“詐欺”の可能性はありますか？ 偽メールを見抜くポイントは？",
-   "米国株式市場＝続落、エヌビディア決算・アンソロピック上場控え",
-   "ダイヤモンドが新たな能力を発揮、半導体チップの放熱分野で活躍―中国"
-  ],
-  "last_seen": "2026-12-27"
  },
  "github.com": {
   "publisher": "github.com",
@@ -500,6 +500,36 @@
    "米、スペースXに衛星100万基の配備承認 宇宙にAIデータセンター構築へ"
   ],
   "last_seen": "2026-12-23"
+ },
+ "jiji.com": {
+  "publisher": "時事ドットコム",
+  "count": 2,
+  "first_seen": "2026-10-14",
+  "examples": [
+   "画像・写真：米大統領、半導体規制法案「署名せぬ」：時事ドットコム",
+   "対米投資第３弾で半導体工場建設 東京エレ装置供給、ルネサスは調達"
+  ],
+  "last_seen": "2026-12-28"
+ },
+ "ai.freelance-job.com": {
+  "publisher": "ai.freelance-job.com",
+  "count": 2,
+  "first_seen": "2026-12-19",
+  "examples": [
+   "OpenAIのAIが60年未解決の数学難問を6日で「弱い形」から「強い形」の証明へ — 独立検証はこれから",
+   "MistralがNVIDIAと共同開発した「Mistral 5」— 中国勢（DeepSeek・Qwen・Kimi）に欧州から初の本格対抗モデルが登場"
+  ],
+  "last_seen": "2026-12-28"
+ },
+ "news.mynavi.jp": {
+  "publisher": "マイナビニュース",
+  "count": 2,
+  "first_seen": "2026-12-26",
+  "examples": [
+   "半導体工場のAI化は無人化が目的ではない、NVIDIA幹部が語るAI-defined fabの未来",
+   "AIエージェントの「結婚式」は一度ではなかった、OpenAIが詳細報告書を公開"
+  ],
+  "last_seen": "2026-12-28"
  },
  "thecanadianpressnews.ca": {
   "publisher": "thecanadianpressnews.ca",
@@ -912,15 +942,6 @@
   "first_seen": "2026-10-14",
   "examples": [
    "A Cybersecurity Expert Said He Could Beat Ransomware. Prosecutors Say He Paid Hackers Over $8 Million"
-  ],
-  "last_seen": "2026-10-14"
- },
- "jiji.com": {
-  "publisher": "時事ドットコム",
-  "count": 1,
-  "first_seen": "2026-10-14",
-  "examples": [
-   "対米投資第３弾で半導体工場建設 東京エレ装置供給、ルネサスは調達"
   ],
   "last_seen": "2026-10-14"
  },
@@ -1608,15 +1629,6 @@
   ],
   "last_seen": "2026-12-19"
  },
- "ai.freelance-job.com": {
-  "publisher": "ai.freelance-job.com",
-  "count": 1,
-  "first_seen": "2026-12-19",
-  "examples": [
-   "MistralがNVIDIAと共同開発した「Mistral 5」— 中国勢（DeepSeek・Qwen・Kimi）に欧州から初の本格対抗モデルが登場"
-  ],
-  "last_seen": "2026-12-19"
- },
  "excite.co.jp": {
   "publisher": "Excite エキサイト",
   "count": 1,
@@ -1634,15 +1646,6 @@
    "宇宙の安全守る防衛省の衛星、2月27日にH3ロケットで打ち上げへ"
   ],
   "last_seen": "2026-12-23"
- },
- "news.mynavi.jp": {
-  "publisher": "マイナビニュース",
-  "count": 1,
-  "first_seen": "2026-12-26",
-  "examples": [
-   "AIエージェントの「結婚式」は一度ではなかった、OpenAIが詳細報告書を公開"
-  ],
-  "last_seen": "2026-12-26"
  },
  "saga-s.co.jp": {
   "publisher": "佐賀新聞",
@@ -1670,5 +1673,14 @@
    "2026年 中国の人型ロボット出荷台数が世界全体の9割超に"
   ],
   "last_seen": "2026-12-27"
+ },
+ "kindou.info": {
+  "publisher": "kindou.info",
+  "count": 1,
+  "first_seen": "2026-12-28",
+  "examples": [
+   "読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた"
+  ],
+  "last_seen": "2026-12-28"
  }
 }
