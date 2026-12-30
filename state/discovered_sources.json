@@ -87,6 +87,17 @@
   ],
   "last_seen": "2026-12-28"
  },
+ "sankei.com": {
+  "publisher": "sankei.com",
+  "count": 6,
+  "first_seen": "2026-11-03",
+  "examples": [
+   "半導体工場の宿泊需要を狙うスーパーホテル 広島は地酒無料…熊本・北海道への出店戦略",
+   "政府、オープンAIと覚書 サイバー攻撃対策 CEO「これほどの規模の協力は他にない」",
+   "ベセント財務長官に責任転嫁画策か エヌビディアの半導体中国流出でラトニック商務長官"
+  ],
+  "last_seen": "2026-12-30"
+ },
  "xenospectrum.com": {
   "publisher": "XenoSpectrum",
   "count": 5,
@@ -97,17 +108,6 @@
    "Samsungが自社製4nmを使わずTSMCの3nmを採用へ、NVIDIAの次世代HBMで異例の判断"
   ],
   "last_seen": "2026-11-13"
- },
- "sankei.com": {
-  "publisher": "sankei.com",
-  "count": 5,
-  "first_seen": "2026-11-03",
-  "examples": [
-   "政府、オープンAIと覚書 サイバー攻撃対策 CEO「これほどの規模の協力は他にない」",
-   "ベセント財務長官に責任転嫁画策か エヌビディアの半導体中国流出でラトニック商務長官",
-   "AIエージェントで共通規格の対応拡大 エヌビディア、マイクロソフトなど4社協力"
-  ],
-  "last_seen": "2026-12-15"
  },
  "github.com": {
   "publisher": "github.com",
@@ -1682,5 +1682,23 @@
    "読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた"
   ],
   "last_seen": "2026-12-28"
+ },
+ "shikiho.toyokeizai.net": {
+  "publisher": "四季報オンライン",
+  "count": 1,
+  "first_seen": "2026-12-30",
+  "examples": [
+   "アドバンテストなど半導体関連が軟調､米国株安が波及"
+  ],
+  "last_seen": "2026-12-30"
+ },
+ "kabu-ir.com": {
+  "publisher": "https://kabu-ir.com/",
+  "count": 1,
+  "first_seen": "2026-12-30",
+  "examples": [
+   "【ダイヤモンド半導体が実用化へ前進】イーディーピーが２インチウエハ開発、次世代パワー半導体の可能性"
+  ],
+  "last_seen": "2026-12-30"
  }
 }
