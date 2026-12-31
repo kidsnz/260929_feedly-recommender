@@ -43,6 +43,17 @@
   ],
   "last_seen": "2026-11-14"
  },
+ "topics.smt.docomo.ne.jp": {
+  "publisher": "ｄメニューニュース",
+  "count": 8,
+  "first_seen": "2026-10-06",
+  "examples": [
+   "先端半導体の輸出規制を強化する法案、米議会で可決…日本企業への影響は必至",
+   "米国進出の韓国半導体材料企業、建設費倍増と需要の立ち上がり遅れで苦戦―中国メディア",
+   "韓国ソウル大に半導体契約学科、サムスンとSKが支援＝ネットは批判「就職のための大学か」"
+  ],
+  "last_seen": "2026-12-31"
+ },
  "mezha.net": {
   "publisher": "mezha.net",
   "count": 7,
@@ -75,17 +86,6 @@
    "ゲーム関係の会社に勤めていた頃、「明日コミケに行って、うちのゲームの二次創作本全部買ってきて」という命を受けたことがある→関係者は実際かなりチェックしているらしい"
   ],
   "last_seen": "2026-12-24"
- },
- "topics.smt.docomo.ne.jp": {
-  "publisher": "ｄメニューニュース",
-  "count": 6,
-  "first_seen": "2026-10-06",
-  "examples": [
-   "韓国ソウル大に半導体契約学科、サムスンとSKが支援＝ネットは批判「就職のための大学か」",
-   "Q. 「情報漏えいのお知らせ」メールが“詐欺”の可能性はありますか？ 偽メールを見抜くポイントは？",
-   "米国株式市場＝続落、エヌビディア決算・アンソロピック上場控え"
-  ],
-  "last_seen": "2026-12-28"
  },
  "sankei.com": {
   "publisher": "sankei.com",
@@ -240,6 +240,17 @@
    "【サイバー攻撃】個人情報、闇サイトで売買"
   ],
   "last_seen": "2026-12-23"
+ },
+ "ai.freelance-job.com": {
+  "publisher": "ai.freelance-job.com",
+  "count": 3,
+  "first_seen": "2026-12-19",
+  "examples": [
+   "OracleがBroadcomから157億ドル（約1.6兆円）を借りてOpenAI製チップを\"代理購入\" — NVIDIAに依存しないAIインフラ構築が本格始動",
+   "OpenAIのAIが60年未解決の数学難問を6日で「弱い形」から「強い形」の証明へ — 独立検証はこれから",
+   "MistralがNVIDIAと共同開発した「Mistral 5」— 中国勢（DeepSeek・Qwen・Kimi）に欧州から初の本格対抗モデルが登場"
+  ],
+  "last_seen": "2026-12-31"
  },
  "bloomberg.com": {
   "publisher": "bloomberg.com",
@@ -508,16 +519,6 @@
   "examples": [
    "画像・写真：米大統領、半導体規制法案「署名せぬ」：時事ドットコム",
    "対米投資第３弾で半導体工場建設 東京エレ装置供給、ルネサスは調達"
-  ],
-  "last_seen": "2026-12-28"
- },
- "ai.freelance-job.com": {
-  "publisher": "ai.freelance-job.com",
-  "count": 2,
-  "first_seen": "2026-12-19",
-  "examples": [
-   "OpenAIのAIが60年未解決の数学難問を6日で「弱い形」から「強い形」の証明へ — 独立検証はこれから",
-   "MistralがNVIDIAと共同開発した「Mistral 5」— 中国勢（DeepSeek・Qwen・Kimi）に欧州から初の本格対抗モデルが登場"
   ],
   "last_seen": "2026-12-28"
  },
@@ -1700,5 +1701,32 @@
    "【ダイヤモンド半導体が実用化へ前進】イーディーピーが２インチウエハ開発、次世代パワー半導体の可能性"
   ],
   "last_seen": "2026-12-30"
+ },
+ "newssalt.com": {
+  "publisher": "NEWS SALT",
+  "count": 1,
+  "first_seen": "2026-12-31",
+  "examples": [
+   "半導体を冷やしながら発電する技術を実証 データセンターなどでの活用を目指す"
+  ],
+  "last_seen": "2026-12-31"
+ },
+ "chiba-tv.com": {
+  "publisher": "千葉テレビ放送株式会社",
+  "count": 1,
+  "first_seen": "2026-12-31",
+  "examples": [
+   "中国製人型ロボットが欧州の自動車工場で大活躍、三つの関門を突破"
+  ],
+  "last_seen": "2026-12-31"
+ },
+ "ncctv.co.jp": {
+  "publisher": "NCC長崎文化放送",
+  "count": 1,
+  "first_seen": "2026-12-31",
+  "examples": [
+   "サイバー攻撃による情報漏洩8億7490万件 去年の18倍に激増 9月以降、被害連鎖広がる"
+  ],
+  "last_seen": "2026-12-31"
  }
 }
