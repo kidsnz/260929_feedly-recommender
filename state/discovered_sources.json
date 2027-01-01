@@ -186,6 +186,17 @@
   ],
   "last_seen": "2026-12-27"
  },
+ "newsdig.tbs.co.jp": {
+  "publisher": "TBS NEWS DIG",
+  "count": 4,
+  "first_seen": "2026-10-31",
+  "examples": [
+   "アップルとマイクロン、85億ドル規模の提携発表－5G向けメモリー開発 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+   "メタが湿地帯に“30兆円の賭け” 巨大データセンター投資のウラに「破格の税優遇」",
+   "【倒産】半導体製造装置の設計・製作業者が破産手続き開始決定 負債は約5000万円【帝国データバンク】"
+  ],
+  "last_seen": "2027-01-01"
+ },
  "47news.jp": {
   "publisher": "47news.jp",
   "count": 3,
@@ -196,17 +207,6 @@
    "【速報】エヌビディアCEO、女性幹部とも不倫か"
   ],
   "last_seen": "2026-12-11"
- },
- "newsdig.tbs.co.jp": {
-  "publisher": "TBS NEWS DIG",
-  "count": 3,
-  "first_seen": "2026-10-31",
-  "examples": [
-   "メタが湿地帯に“30兆円の賭け” 巨大データセンター投資のウラに「破格の税優遇」",
-   "【倒産】半導体製造装置の設計・製作業者が破産手続き開始決定 負債は約5000万円【帝国データバンク】",
-   "OpenAIが資金調達目標を100億ドル引き下げ、AI株安響く－FT紙"
-  ],
-  "last_seen": "2026-12-13"
  },
  "digitaltoday.co.kr": {
   "publisher": "디지털투데이",
@@ -251,6 +251,17 @@
    "MistralがNVIDIAと共同開発した「Mistral 5」— 中国勢（DeepSeek・Qwen・Kimi）に欧州から初の本格対抗モデルが登場"
   ],
   "last_seen": "2026-12-31"
+ },
+ "remio.ai": {
+  "publisher": "remio",
+  "count": 3,
+  "first_seen": "2026-10-04",
+  "examples": [
+   "XTX、香港上場初日に114%高 半導体2社に買い集まる",
+   "OpenAIとNASKの提携、AIの安全性・セキュリティ研究を拡大",
+   "OpenAI Jalapeño推論チップ、Nvidiaの汎用AIハードウェアに挑む"
+  ],
+  "last_seen": "2027-01-01"
  },
  "bloomberg.com": {
   "publisher": "bloomberg.com",
@@ -341,16 +352,6 @@
    "Sources: Anthropic's stock match of employee charity gifts hit $660M+ in the six months through March, likely to reach billions post-IPO, diluting shareholders (Cory Weinberg/The Information)"
   ],
   "last_seen": "2026-10-22"
- },
- "remio.ai": {
-  "publisher": "remio",
-  "count": 2,
-  "first_seen": "2026-10-04",
-  "examples": [
-   "OpenAIとNASKの提携、AIの安全性・セキュリティ研究を拡大",
-   "OpenAI Jalapeño推論チップ、Nvidiaの汎用AIハードウェアに挑む"
-  ],
-  "last_seen": "2026-10-23"
  },
  "itmedia.co.jp": {
   "publisher": "itmedia.co.jp",
@@ -1728,5 +1729,32 @@
    "サイバー攻撃による情報漏洩8億7490万件 去年の18倍に激増 9月以降、被害連鎖広がる"
   ],
   "last_seen": "2026-12-31"
+ },
+ "novaist.jp": {
+  "publisher": "NOVAIST",
+  "count": 1,
+  "first_seen": "2027-01-01",
+  "examples": [
+   "OpenAI初の独自AIチップ調達に最大157億ドル オラクルによる購入・リース構想"
+  ],
+  "last_seen": "2027-01-01"
+ },
+ "dxmagazine.jp": {
+  "publisher": "DXマガジン",
+  "count": 1,
+  "first_seen": "2027-01-01",
+  "examples": [
+   "OpenAIがIntel搭載Mac向けChatGPTアプリ・Codexの公式サポートを1/15終了！"
+  ],
+  "last_seen": "2027-01-01"
+ },
+ "mag.minkabu.jp": {
+  "publisher": "みんかぶ（マガジン）",
+  "count": 1,
+  "first_seen": "2027-01-01",
+  "examples": [
+   "キオクシアが下落してもSNSでは話題沸騰…累計利益100億円を達成したテスタが半導体相場の転換点で見ていたもの"
+  ],
+  "last_seen": "2027-01-01"
  }
 }
